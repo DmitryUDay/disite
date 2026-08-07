@@ -37,7 +37,6 @@ a{
   border-radius: 20px;
   color: white;
   transition: all 0.3s;
-  /* position: absolute; */
   display: inline-block;
   left: 10px;
 }

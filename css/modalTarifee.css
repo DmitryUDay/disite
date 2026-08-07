@@ -13,7 +13,6 @@
     font-weight: bold;
 }
 
-/* ЗАДНИЙ ФОН (Затемнение и размытие на весь экран) */
 .sas-modal-overlay {
     position: fixed;
     z-index: 10000;
@@ -25,47 +24,40 @@
     backdrop-filter: blur(5px);
     overflow: auto;
     
-    /* Центрируем внутреннее контентное окно ровно по центру экрана */
-    display: none; /* Управляется через JS (будет flex) */
+    display: none;
     justify-content: center;
     align-items: center;
     
-    /* Анимация плавного появления самого фона */
     opacity: 0;
     transition: opacity 0.3s ease;
 }
 
-/* Когда JS добавляет класс active — фон плавно проявляется */
 .sas-modal-overlay.active {
     opacity: 1;
 }
 
-/* САМО КОНТЕНТНОЕ ОКНО (Вылетает отдельно из песчинки) */
 .sas-modal-content {
-    background: #222; /* Поставил темный для примера, измени на свой (например #fff) */
+    background: #222;
     color: #fff;
     padding: 25px;
     border-radius: 12px;
     max-width: 500px;
     width: 90%;
     position: relative;
+    
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
     
-    /* Изначально окно сжато в точку (scale 0) и прозрачное */
     transform: scale(0);
     opacity: 0;
     
-    /* Плавный переход: transform с эффектом отскока, opacity — просто плавно */
     transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
 }
 
-/* Когда оверлей активен, окно внутри него разжимается до оригинального размера */
 .sas-modal-overlay.active .sas-modal-content {
     transform: scale(1);
     opacity: 1;
 }
 
-/* Кнопка закрытия (крестик) */
 .sas-close {
     position: absolute;
     top: 15px;
@@ -89,6 +81,7 @@
     max-width: 500px;
     position: relative;
     font-family: sans-serif;
+    
 }
 
 .sas-close {
@@ -141,4 +134,15 @@
 .sas-plan-status {
     font-weight: bold;
     font-size: 14px;
+}
+
+
+.contanter{
+    height: 50vh;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+
+.contanter a{
+    text-decoration: underline;
 }

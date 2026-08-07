@@ -5,12 +5,10 @@ a[id="NF"] {
     transition: all 0.3s ease;
 }
 
-/* Класс, который добавляется при нажатии */
 a[id="NF"].clicked {
     animation: nfRedden 0.4s ease forwards;
 }
 
-/* Анимация покраснения */
 @keyframes nfRedden {
     0% {
         color: inherit;
@@ -30,7 +28,6 @@ a[id="NF"].clicked {
     }
 }
 
-/* Модальное окно */
 .modal-overlay {
     position: fixed;
     top: 0;

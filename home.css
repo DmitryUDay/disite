@@ -10,18 +10,6 @@
 }
 
 body, html{
-    /* &::-webkit-scrollbar {
-      display: none;
-    } */
-
-    /* Для Firefox */
-    /* scrollbar-width: none; */
-
-    /* Для старого Internet Explorer и старого Edge */
-    /* -ms-overflow-style: none;  */
-    
-    /* На всякий случай убедимся, что скролл вообще разрешен */
-    /* overflow-y: scroll; */
     max-width: 100%;
     background-color: white;
     scroll-behavior: smooth;
@@ -221,7 +209,7 @@ h1,h2{
 .carousel {
   width: 100%;
   overflow: hidden;
-  padding: 40px 0; /* Добавил отступы сверху и снизу, чтобы увеличенная картинка не обрезалась */
+  padding: 40px 0;
 }
 
 .carousel-track {
@@ -230,20 +218,18 @@ h1,h2{
   animation: scroll 35s linear infinite;
 }
 
-/* Этот класс будет вешаться через JS при наведении */
 .carousel-track.paused {
   animation-play-state: paused;
 }
 
 .carousel-item {
   margin: 0 20px;
-  transition: transform 0.4s ease; /* Плавный зум всей карточки */
+  transition: transform 0.4s ease;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-/* Стили для ссылок внутри карточек, чтобы не ломали верстку */
 .carousel-item a {
   text-decoration: none;
   color: inherit;
@@ -264,10 +250,9 @@ h1,h2{
   transition: transform 0.4s ease;
 }
 
-/* Класс для увеличения картинки при клике/наведении */
 .carousel-item.zoomed {
-  transform: scale(1.1); /* Увеличиваем карточку на 10% */
-  z-index: 10; /* Чтобы она была поверх соседей */
+  transform: scale(1.1);
+  z-index: 10;
 }
 
 @keyframes scroll {
@@ -275,7 +260,6 @@ h1,h2{
     transform: translateX(0);
   }
   to {
-    /* JS сам посчитает точную ширину половины трека, но -50% — это база для клонированных элементов */
     transform: translateX(-50%);
   }
 }
@@ -287,10 +271,9 @@ h1,h2{
   border-radius: 20px;
   margin-bottom: 30px;
   background-color: #D9E7FF;
-  width: 100%; /* Лучше 100%, чтобы занимало всю ширину родителя */
-  /* padding: 40px; */
+  width: 100%;
   padding-top: 20px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Немного тени */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
 .cardRandom img{
@@ -354,7 +337,7 @@ h1,h2{
 .accordion-icon img {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* или cover, если нужно */
+  object-fit: contain;
   display: block;
 }
 
@@ -474,12 +457,11 @@ h1,h2{
   width: 30%;
   padding: 10px;
   background-color: #ededed;
-  border-radius: 50%; /* Возвращай круг взад, теперь всё будет ровно */
+  border-radius: 50%;
   
-  /* ВОТ ЭТИ ДВЕ СТРОЧКИ ВСЁ ИСПРАВЯТ: */
-  box-sizing: border-box;  /* Паддинг больше не будет распирать ширину в прямоугольник */
-  aspect-ratio: 1 / 1;     /* Гарантирует идеальный круг при любых раскладах */
-  object-fit: contain;     /* На всякий случай, чтобы сама иконка не сжималась */
+  box-sizing: border-box;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
 }
 
 .consult-box {
@@ -518,16 +500,16 @@ h1,h2{
 .cardWhat ul {
   margin: 0;
   padding: 0;
-  list-style: none; /* Убираем стандартные точки */
+  list-style: none;
 }
 
 .cardWhat li {
-  display: flex;        /* Делаем flex-контейнер */
-  align-items: center;  /* Выравниваем по вертикали */
+  display: flex;
+  align-items: center;
   margin-bottom: 12px;
   line-height: 1.5;
   color: #444;
-  min-height: 24px;     /* Гарантируем минимальную высоту */
+  min-height: 24px;
 }
 
 .cardWhat li:last-child {
@@ -538,10 +520,10 @@ h1,h2{
   content: "•";
   color: #0066cc;
   font-size: 24px;
-  line-height: 1;       /* Убираем влияние на высоту строки */
-  margin-right: 12px;   /* Отступ между точкой и текстом */
-  flex-shrink: 0;       /* Точка не сжимается */
-  align-self: center;   /* Дополнительное выравнивание */
+  line-height: 1;
+  margin-right: 12px;
+  flex-shrink: 0;
+  align-self: center;
 }
 
 .salles{
@@ -634,12 +616,6 @@ ul li::before {
   background-color: #01909d;
 }
 
-.btnSocSend i{
-  justify-content: center;
-  color: white;
-  font-size: 40px;
-}
-
 
 
 .whiteIcons{
@@ -652,9 +628,16 @@ ul li::before {
 
 
 
+.policySendii{
+  margin: 10px;
+  text-align: center;
+  color: rgb(150, 150, 150);
+  font-size: 10px;
+}
 
-
-
+.policySendii a{
+  text-decoration: underline;
+}
 
 
 
@@ -696,7 +679,7 @@ ul li::before {
   width: 100%;
   padding: 12px 14px;
   font-size: 15px;
-  border: 1px solid #ccc;
+  border: 1px solid #888;
   border-radius: 6px;
   outline: none;
   background: transparent;
@@ -737,12 +720,10 @@ ul li::before {
 
 .sas-lead-group input:not(:focus):not(:placeholder-shown) ~ label,
 .sas-lead-group textarea:not(:focus):not(:placeholder-shown) ~ label {
-  color: #888;
+  color: #bdbdbd;
 }
 
 
-
-/* Кнопка с лоадером-бубликом */
 .sas-lead-submit {
   width: 100%;
   padding: 14px;
@@ -771,7 +752,6 @@ ul li::before {
   cursor: not-allowed;
 }
 
-/* Бублик (Лоадер) */
 .btn-spinner {
   display: none;
   width: 22px;
@@ -799,7 +779,6 @@ ul li::before {
   100% { transform: rotate(360deg); }
 }
 
-/* Стили окон статуса */
 .sas-status-content {
   text-align: center;
   padding: 40px 30px;
@@ -823,7 +802,6 @@ ul li::before {
   font-size: 14px;
 }
 
-/* SVG Галочка (Зеленая) */
 .icon-success .checkmark-circle {
   stroke: #28a745;
   stroke-width: 2;
@@ -834,7 +812,6 @@ ul li::before {
   stroke-linecap: round;
 }
 
-/* SVG Крест (Красный) */
 .icon-error .cross-circle {
   stroke: #dc3545;
   stroke-width: 2;
@@ -845,7 +822,6 @@ ul li::before {
   stroke-linecap: round;
 }
 
-/* SVG Треугольник (Оранжевый) */
 .icon-network .triangle-path {
   stroke: #fd7e14;
   stroke-width: 2;
@@ -875,6 +851,10 @@ ul li::before {
     width: 100%;
   }
 
+  .whiteIcons{
+    width: 20px;
+  }
+
   .cardPriceSite{
     width: 100%;
   }
@@ -897,12 +877,12 @@ ul li::before {
   }
 
   .consult-box {
-    justify-content: center; /* центрируем строки */
+    justify-content: center;
     text-align: center;
   }
 
   .help-button {
-    margin: 0 auto; /* центр по горизонтали */
+    margin: 0 auto;
   }
 
   .rdr{

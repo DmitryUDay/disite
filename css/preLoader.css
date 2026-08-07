@@ -6,7 +6,6 @@
   z-index: 9999;
   transition: opacity 0.5s ease;
 }
-/* Простая анимация крутилки */
 .spinner {
   width: 50px; height: 50px;
   border: 5px solid #ededed;

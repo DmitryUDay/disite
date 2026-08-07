@@ -2,7 +2,7 @@
 :root {
     --bg-color: #ffffff;
     --secondary-bg: #f8f9fa;
-    --accent-color: #00a4b2; /* Твой фирменный цвет */
+    --accent-color: #00a4b2;
     --text-main: #1a1a1a;
     --text-secondary: #666666;
     --border-color: #e5e7eb;
@@ -32,14 +32,12 @@ h1{
   color: rgb(64, 64, 64);
 }
 
-/* Анимации */
 @keyframes fadeInUp {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
 }
 .animate { animation: fadeInUp 0.7s ease-out forwards; }
 
-/* Header */
 header { padding: 80px 0 50px; text-align: center; }
 .brand-badge { 
     display: inline-block;
@@ -55,7 +53,6 @@ header { padding: 80px 0 50px; text-align: center; }
 .hh1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 20px; color: var(--text-main); letter-spacing: -1.5px; }
 .subtitle { color: var(--text-secondary); font-size: 1.25rem; max-width: 700px; margin: 0 auto; }
 
-/* Кнопки экосистемы */
 .eco-buttons {
     display: flex;
     justify-content: center;
@@ -76,7 +73,6 @@ header { padding: 80px 0 50px; text-align: center; }
 .btn-outline { color: var(--accent-color); }
 .btn-outline:hover { background: rgba(0, 164, 178, 0.05); transform: translateY(-2px); }
 
-/* Преимущества */
 .features { padding: 80px 0; }
 .features-grid {
     display: grid;
@@ -94,7 +90,6 @@ header { padding: 80px 0 50px; text-align: center; }
 .feature-item h3 { margin-bottom: 12px; color: var(--accent-color); }
 .feature-item p { color: var(--text-secondary); font-size: 0.95rem; }
 
-/* Цены */
 .pricing { padding-bottom: 100px; }
 .price-card {
     background: #fff;
@@ -115,7 +110,6 @@ header { padding: 80px 0 50px; text-align: center; }
 .price-val { font-size: 3.5rem; font-weight: 800; margin: 20px 0; color: var(--text-main); }
 .price-val span { font-size: 1.2rem; color: var(--text-secondary); }
 
-/* TG Admin Section */
 .tg-section {
     background: var(--secondary-bg);
     padding: 60px;
@@ -203,17 +197,8 @@ header { padding: 80px 0 50px; text-align: center; }
 }
 
 
-
-
-
-
-
-
-/* Адаптив */
 @media (max-width: 768px) {
     hh1 { font-size: 2.5rem; }
     .tg-section { flex-direction: column; text-align: center; padding: 30px; }
     .pricing-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
 }
-
-
