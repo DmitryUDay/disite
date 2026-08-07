@@ -138,7 +138,7 @@ h1,h2{
   border-radius: 10px;
 }
 .buttonPrice1:hover{
-  background-color: #00737e;
+  background-color: #01909d;
 }
 
 .hero-buttons {
@@ -186,7 +186,7 @@ h1,h2{
 }
 
 #blue:hover{
-  background-color: #007e89;
+  background-color: #01909d;
 
 }
 #whitee:hover{
@@ -586,7 +586,7 @@ h1,h2{
 }
 
 ul {
-    list-style: none; /* Убираем стандартные точки */
+    list-style: none;
     padding: 0;
     text-align: center;
 }
@@ -595,11 +595,10 @@ ul li {
     text-align: center;
 }
 
-/* Добавляем свои точки через псевдоэлемент */
 ul li::before {
     content: "•";
     margin-right: 10px;
-    color: #000000; /* Цвет точки */
+    color: #000000;
 }
 
 
@@ -610,6 +609,261 @@ ul li::before {
   margin-top: 20px;
   text-decoration: underline;
 }
+
+
+
+
+.buttonSocial{
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btnSocSend{
+  background-color: #00A4B2;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 20px;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btnSocSend:hover{
+  background-color: #01909d;
+}
+
+.btnSocSend i{
+  justify-content: center;
+  color: white;
+  font-size: 40px;
+}
+
+
+
+.whiteIcons{
+  vertical-align: middle;
+  width: 30px;
+  filter: invert(100%);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sas-lead-overlay.sas-lead-active {
+  opacity: 1;
+}
+
+.sas-lead-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.sas-lead-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+}
+
+.sas-lead-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.sas-lead-group input,
+.sas-lead-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  background: transparent;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.sas-lead-group label {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  color: #888;
+  font-size: 15px;
+  pointer-events: none;
+  background-color: #fff;
+  padding: 0 4px;
+  transition: all 0.2s ease-out;
+}
+
+.sas-lead-group textarea {
+  resize: vertical;
+}
+
+.sas-lead-group input:focus,
+.sas-lead-group textarea:focus {
+  border-color: #00A4B2;
+}
+
+.sas-lead-group input:focus ~ label,
+.sas-lead-group input:not(:placeholder-shown) ~ label,
+.sas-lead-group input:-webkit-autofill ~ label,
+.sas-lead-group textarea:focus ~ label,
+.sas-lead-group textarea:not(:placeholder-shown) ~ label {
+  top: -8px;
+  font-size: 12px;
+  color: #00A4B2;
+}
+
+.sas-lead-group input:not(:focus):not(:placeholder-shown) ~ label,
+.sas-lead-group textarea:not(:focus):not(:placeholder-shown) ~ label {
+  color: #888;
+}
+
+
+
+/* Кнопка с лоадером-бубликом */
+.sas-lead-submit {
+  width: 100%;
+  padding: 14px;
+  background: #00A4B2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  transition: background 0.2s ease;
+}
+
+.sas-lead-submit:hover {
+  background: #00a4b2;
+}
+
+.sas-lead-submit:disabled {
+  background: #00a4b2;
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+/* Бублик (Лоадер) */
+.btn-spinner {
+  display: none;
+  width: 22px;
+  height: 22px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #ffffff;
+  animation: sas-spin 0.8s infinite linear;
+}
+
+.sas-lead-submit.loading .btn-text {
+  display: none;
+}
+
+.btn-text{
+  color: white;
+}
+
+.sas-lead-submit.loading .btn-spinner {
+  display: block;
+}
+
+@keyframes sas-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Стили окон статуса */
+.sas-status-content {
+  text-align: center;
+  padding: 40px 30px;
+}
+
+.status-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 15px;
+}
+
+.status-title {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.status-desc {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* SVG Галочка (Зеленая) */
+.icon-success .checkmark-circle {
+  stroke: #28a745;
+  stroke-width: 2;
+} 
+.icon-success .checkmark-check {
+  stroke: #28a745;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+/* SVG Крест (Красный) */
+.icon-error .cross-circle {
+  stroke: #dc3545;
+  stroke-width: 2;
+}
+.icon-error .cross-path {
+  stroke: #dc3545;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+/* SVG Треугольник (Оранжевый) */
+.icon-network .triangle-path {
+  stroke: #fd7e14;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.icon-network .triangle-mark {
+  stroke: #fd7e14;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.icon-network .triangle-dot {
+  fill: #fd7e14;
+}
+
+
+
+
+
 
 
 

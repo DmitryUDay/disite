@@ -15,6 +15,7 @@
 
 
     <link rel="stylesheet" href="home.css"> <!-- Домашний стиль -->
+    <link rel="stylesheet" href="css/contactReport.css"> <!-- Модальное окно с заявкой -->
     <link rel="stylesheet" href="css/tabliciaHome.css"><!-- Стиль таблиц цен -->
     <link rel="stylesheet" href="css/homeAnimate.css"><!-- Анимации страницы -->
     <link rel="stylesheet" href="css/helper.css"><!-- Стиль мастера настроек -->
@@ -24,7 +25,7 @@
     <link rel="stylesheet" href="css/modalTarifee.css"><!-- Сас окно для подробностей о платных под. услугах -->
     <link rel="stylesheet" href="css/defoult-header.css"><!-- Дуфолтный хедер -->
     <link rel="stylesheet" href="css/modalSetupWizard.css"><!-- Стиль окна мастера настроек -->
-    <link rel="stylesheet" href="css/modalPaypay.css"><!-- Модалка способов оплаты -->
+    <!-- <link rel="stylesheet" href="css/modalPaypay.css">Модалка способов оплаты -->
     <link rel="stylesheet" href="css/preLoader.css"><!-- Прелодер -->
     <link rel="stylesheet" href="css/floatButton.css"><!-- Плавающие кнопки вверх и чат -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -69,7 +70,7 @@
             <a onclick="openContactSphere(); return false;" class="filling">Помощь</a>
         </div>
         <div>
-            <a onclick="openContactSphere(); return false;">
+            <a onclick="openLeadModal(); return false;">
                 <div class="vib">Обсудить проект</div>
             </a>
         </div>
@@ -85,6 +86,14 @@
     </div>
 
     <div class="overlay" id="overlay"></div>
+
+    
+
+
+
+
+
+
 
 
     <div class="bannerPrices">
@@ -513,7 +522,7 @@
     <br>
     <br>
     <h2 align="center">Disite — быстрая разработка сайтов для старта бизнеса</h2>
-    <p align="center">Проект команды UDay. Создаем простые, быстрые и недорогие сайты-визитки, которые сразу готовы приводить вам клиентов. Никакой переплаты за лишние функции.</p>
+    <p align="center">Проект команды UDay. Создаем простые, быстрые и недорогие сайты, которые сразу готовы приводить вам клиентов. Никакой переплаты за лишние функции.</p>
 
     <div style="margin: 70px 25px 0 25px;">
 
@@ -619,7 +628,7 @@
                     <a href="about.html">О нас</a>
                     <a id="NF">Портфолио</a>
                     <a onclick="openContactSphere(); return false;">Контакты</a>
-                    <a href="https://t.me/Disite_studio">Блог</a>
+                    <a href="blog.html">Блог</a>
                     <a id="NF">Отзывы клиентов</a>
                 </div>
             </div>
@@ -667,7 +676,7 @@
 
     <button id="scrollToTop" title="Наверх"><i class="fas fa-chevron-up" id="circi"></i><p>Наверх</p></button>
 
-    <button id="chatButton" onclick="openContactSphere(); return false;" target="_blank" title="Открыть чат"><i class="fas fa-comments" style="color: white;"></i></button>
+    <button id="chatButton" onclick="openLeadModal(); return false;" target="_blank" title="Открыть чат"><i class="fas fa-comments" style="color: white;"></i></button>
 
 
 
@@ -763,6 +772,94 @@
     </div>
 </div>
 
+<!-- ОСНОВНАЯ МОДАЛКА ЗАКАЗА -->
+<div id="sasLeadModalOverlay" class="sas-lead-overlay">
+  <div class="sas-lead-content">
+    <button onclick="closeLeadModal()" class="sas-lead-close">&times;</button>
+
+    <h2 style="margin: 0 0 15px 0; color: #222;">Заказать сайт</h2>
+    
+    <form id="sasLeadForm" autocomplete="off">
+      <input type="hidden" name="access_key" value="0cb43c9e-1df0-4f58-82f3-de08295cbde3">
+
+      <div class="sas-lead-group">
+        <input type="text" id="sasName" name="name" placeholder=" " required>
+        <label for="sasName">Ваше имя</label>
+      </div>
+
+      <div class="sas-lead-group">
+        <input type="text" id="sasContact" name="contact" placeholder=" " required>
+        <label for="sasContact">Телефон / Telegram / Email</label>
+      </div>
+
+      <div class="sas-lead-group">
+        <textarea id="sasMessage" name="message" rows="3" placeholder=" "></textarea>
+        <label for="sasMessage">Пожелания к проекту</label>
+      </div>
+
+      <button type="submit" id="sasLeadSubmitBtn" class="sas-lead-submit">
+        <span class="btn-text">Отправить заявку</span>
+        <span class="btn-spinner"></span>
+      </button>
+    </form>
+
+    <div class="buttonSocial">
+      <div class="btnSocSend">
+        <a href="https://t.me/Manager_Disite"><img src="mamka/social/tgIcon.webp" alt="" class="whiteIcons"></a>
+      </div>
+      <div class="btnSocSend">
+        <a href="https://max.ru/join/bd5VgkCYsEJRKg8mtF-tIuv-vICw0paNbUig97ygRlk"><img src="mamka/social/maxim.webp" alt="" class="whiteIcons"></a>
+      </div>
+      <div class="btnSocSend">
+        <a href="https://vk.ru/disite_studio"><img src="mamka/social/vkIcon.webp" alt="" class="whiteIcons"></a>
+      </div>
+      <div class="btnSocSend">
+        <a href="https://wa.me/79881892838"><img src="mamka/social/wakawaka.webp" alt="" class="whiteIcons"></a>
+      </div>
+      <div class="btnSocSend">
+        <a href="mailto:disitedigitalstudio@gmail.com"><img src="mamka/social/email.webp" alt="" class="whiteIcons"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- МОДАЛКА СТАТУСА (УСПЕХ / ОШИБКА / СЕТЬ) -->
+<div id="sasStatusModalOverlay" class="sas-lead-overlay">
+  <div class="sas-lead-content sas-status-content">
+    <button onclick="closeStatusModal()" class="sas-lead-close">&times;</button>
+    
+    <!-- Иконка Успеха -->
+    <div id="statusIconSuccess" class="status-icon icon-success" style="display: none;">
+      <svg viewBox="0 0 52 52">
+        <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+        <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+      </svg>
+    </div>
+
+    <!-- Иконка Ошибки (Красный крест) -->
+    <div id="statusIconError" class="status-icon icon-error" style="display: none;">
+      <svg viewBox="0 0 52 52">
+        <circle class="cross-circle" cx="26" cy="26" r="25" fill="none"/>
+        <path class="cross-path" fill="none" d="M16 16 L36 36 M36 16 L16 36"/>
+      </svg>
+    </div>
+
+    <!-- Иконка Ошибки Сети (Оранжевый треугольник) -->
+    <div id="statusIconNetwork" class="status-icon icon-network" style="display: none;">
+      <svg viewBox="0 0 52 52">
+        <path class="triangle-path" fill="none" d="M26 6 L48 44 L4 44 Z"/>
+        <line x1="26" y1="18" x2="26" y2="30" class="triangle-mark"/>
+        <circle cx="26" cy="37" r="2" class="triangle-dot"/>
+      </svg>
+    </div>
+
+    <h3 id="statusTitle" class="status-title"></h3>
+    <p id="statusDesc" class="status-desc"></p>
+  </div>
+</div>
+
+
+
 <!-- Модальное окно с реквизитами -->
 <div id="rekvizityModal" class="sas-modal-overlay">
     <div class="sas-modal-content">
@@ -816,9 +913,10 @@
 <script src="js/modalTareffe.js"></script><!-- модалка с подробностями о доп услугах -->
 <script src="js/aboutAnimation.js"></script><!-- Анимации всей страницы -->
 <script src="js/modalWizard.js"></script><!-- Модалка мастера настроек -->
-<!-- <script src="js/modalPay.js"></script>Модалка для оплаты -->
 <script src="js/pechatMachine.js"></script><!-- Анимация печати текста -->
 <script src="js/karousel.js"></script><!-- Каруселька -->
+<script src="js/submitApl.js"></script><!-- Оставить заявку окно -->
+<script src="js/requizits.js"></script><!-- Модалка реквизитов -->
 
 
 
@@ -850,65 +948,7 @@
     }
     }
 
-    // 1. Если всё загрузилось быстро (код, картинки)
     window.addEventListener('load', hidePreloader);
 
-    // 2. Страховка: если интернет — пиздец, вырубаем прелоадер через 2 секунды в любом случае
     setTimeout(hidePreloader, 2000);
-</script>
-
-
-
-<script>
-    // ============================================================
-// Модальное окно реквизитов (полная копия стиля sas-модалки)
-// ============================================================
-(function() {
-    const modal = document.getElementById('rekvizityModal');
-    const closeBtn = document.getElementById('rekvizityClose');
-
-    // Функция плавного закрытия
-    function closeModal() {
-        if (!modal) return;
-        modal.classList.remove('active');
-        setTimeout(() => {
-            if (!modal.classList.contains('active')) {
-                modal.style.display = "none";
-            }
-        }, 400);
-    }
-
-    // Функция открытия (вызывайте из любого места)
-    window.openRekvizityModal = function() {
-        if (!modal) return;
-        modal.style.display = "block";
-        setTimeout(() => {
-            modal.classList.add('active');
-        }, 10);
-    };
-
-    // Закрытие по крестику
-    if (closeBtn) {
-        closeBtn.onclick = closeModal;
-    }
-
-    // Закрытие по клику на оверлей
-    if (modal) {
-        modal.onclick = function(event) {
-            if (event.target === modal) {
-                closeModal();
-            }
-        };
-    }
-
-    // Закрытие по кнопке внутри модалки
-    const innerButton = modal ? modal.querySelector('button') : null;
-    if (innerButton) {
-        innerButton.onclick = closeModal;
-    }
-
-    // Делаем функцию доступной глобально
-    window.closeRekvizityModal = closeModal;
-
-})();
 </script>
