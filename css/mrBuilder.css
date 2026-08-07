@@ -1,0 +1,44 @@
+.paddington{
+    padding-top: 50px;
+}
+
+.paddingBody{
+    padding: 50px;
+}
+
+#ZaglavText{
+    width: 70%;
+}
+
+.flexagone{
+    display: flex;
+    gap: 5px;
+}
+
+
+.line{
+    width: 1px;
+    height: auto;
+    background-color: black;
+}
+
+.paddingud{
+    margin: 10px 0;
+}
+
+#bannerGlav{
+    width: 100%;
+    border-radius: 20px;
+}
+
+#zaglav2{
+    width: 70%;
+    font-size: 30px;
+}
+
+.imgDopping {
+    display: block;       /* Превращаем картинку в полноценный блок, текст под неё улетит автоматически */
+    max-width: 100%;      /* Чтобы картинка не вылезала за пределы экрана, если она слишком большая */
+    height: auto;         /* Сохраняем пропорции изображения */
+    margin: 20px auto;    /* Делаем отступы сверху и снизу, а auto выравнивает её по центру */
+}

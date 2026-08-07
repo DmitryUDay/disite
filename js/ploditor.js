@@ -3,6 +3,10 @@ const JSON_URL = 'blog.json';
 
 // 1. Функция-шаблонизатор для генерации HTML одной карточки
 function createCardHtml(article) {
+    // Формируем ссылку на mrBuilder. Передаем ID статьи как query-параметр.
+    // Если на бэке нужен другой формат (например, mrbuilder/html/${article.id}), просто перепиши эту строку.
+    const mrBuilderLink = `mrBuilder.html?id=${article.id}`;
+
     return `
         <div class="cardPloditor">
             <img src="${article.preview}" alt="${article.title}">
@@ -21,7 +25,7 @@ function createCardHtml(article) {
                         <img src="mamka/icons/timeReadBlog.webp" alt="">
                         <p>${article.timeRead}</p>
                     </div>
-                    <a href="${article.link}">Читать статью -></a>
+                    <a href="${mrBuilderLink}">Читать статью -></a>
                 </div>
             </div>
         </div>

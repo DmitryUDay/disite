@@ -1,9 +1,16 @@
+/* ---ДЕФОЛТ ДЛЯ ВСЕХ СТРАНИЦ --- */
 @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap');
 
 *{
     font-family: "Comfortaa", sans-serif;
     margin: 0;
     padding: 0;
+}
+
+body, html{
+    background-color: white;
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
 }
 
 a{
@@ -94,8 +101,6 @@ a{
 .filling.double-line:hover::before {
     width: 60%;
 }
-
-
 
 .burger {
   display: none;
@@ -190,42 +195,32 @@ a{
     transition: all 0.2s;
 }
 
-
-/* --- ДЛЯ ВСЕЙ СТРАНИЦЫ --- */
 html {
-    /* Для Firefox: первый цвет — ползунок, второй — прозрачный трек */
     scrollbar-color: #00A4B2 transparent; 
     scrollbar-width: thin; 
 }
 
-/* Настройки для WebKit (Chrome, Safari, Edge, Opera) */
-
-/* 1. Ширина полосы скролла */
 ::-webkit-scrollbar {
-    width: 5px; /* Толщина твоей ниточки */
+    width: 5px;
 }
 
-/* 2. Полностью убираем фон (трек), делая его прозрачным */
 ::-webkit-scrollbar-track {
     background: transparent; 
 }
 
-/* 3. Убиваем стрелки намертво, если браузер решит их нарисовать */
 ::-webkit-scrollbar-button {
     display: none;
     width: 0;
     height: 0;
 }
 
-/* 4. Сам бегунок (полоска) */
 ::-webkit-scrollbar-thumb {
-    background: #00A4B2; /* Цвет полоски, меняй на любой */
-    border-radius: 10px; /* Скругление, чтобы выглядело аккуратно */
+    background: #00A4B2;
+    border-radius: 10px;
 }
 
-/* 5. Цвет полоски при наведении */
 ::-webkit-scrollbar-thumb:hover {
-    background: #01c2d4; /* Становится чуть ярче при наведении */
+    background: #01c2d4;
 }
 
 
