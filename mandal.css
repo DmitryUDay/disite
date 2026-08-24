@@ -110,13 +110,10 @@ a[id="NF"].clicked {
     cursor: pointer;
     transition: all 0.3s ease;
     font-weight: 600;
-    box-shadow: 0 5px 15px #00a3b25c;
 }
 
 .modal-button:hover {
     background: #01909d;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px #00a3b25c;
 }
 
 .modal-button:active {

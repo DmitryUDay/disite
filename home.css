@@ -51,7 +51,6 @@ h1,h2{
 
 
 .bannerPrices{
-  margin-top: 40px;
   border-bottom-left-radius: 40px;
   border-bottom-right-radius: 40px;
   padding: 30px;
@@ -838,6 +837,10 @@ ul li::before {
 
 
 
+.padaMar{
+  padding-left: 20px;
+  padding-right: 20px;
+}
 
 
 

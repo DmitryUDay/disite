@@ -1,3 +1,7 @@
+// Константа с URL твоей функции Yandex Cloud Functions
+// Замени ссылку ниже на свой актуальный эндпоинт
+const YANDEX_FUNCTION_URL = 'https://functions.yandexcloud.net/d4eqtlf20n12au6n7n5g';
+
 // Управление основной модалкой
 function openLeadModal() {
     const modal = document.getElementById('sasLeadModalOverlay');
@@ -15,33 +19,37 @@ function closeLeadModal() {
     modal.classList.remove('sas-lead-active');
     setTimeout(() => {
         modal.style.display = 'none';
-        if (!document.getElementById('sasStatusModalOverlay').classList.contains('sas-lead-active')) {
+        const statusModal = document.getElementById('sasStatusModalOverlay');
+        if (!statusModal || !statusModal.classList.contains('sas-lead-active')) {
             document.body.style.overflow = '';
         }
     }, 300);
 }
 
-// Управление модалкой статуса
+// Управление модалкой статуса (Успех / Ошибка / Сеть)
 function openStatusModal(type, title, desc) {
     const modal = document.getElementById('sasStatusModalOverlay');
+    if (!modal) {
+        alert(`${title}\n${desc}`);
+        return;
+    }
+
     const iconSuccess = document.getElementById('statusIconSuccess');
     const iconError = document.getElementById('statusIconError');
     const iconNetwork = document.getElementById('statusIconNetwork');
     const titleEl = document.getElementById('statusTitle');
     const descEl = document.getElementById('statusDesc');
 
-    // Прячем все иконки
-    iconSuccess.style.display = 'none';
-    iconError.style.display = 'none';
-    iconNetwork.style.display = 'none';
+    if (iconSuccess) iconSuccess.style.display = 'none';
+    if (iconError) iconError.style.display = 'none';
+    if (iconNetwork) iconNetwork.style.display = 'none';
 
-    // Включаем нужную иконку
-    if (type === 'success') iconSuccess.style.display = 'block';
-    if (type === 'error') iconError.style.display = 'block';
-    if (type === 'network') iconNetwork.style.display = 'block';
+    if (type === 'success' && iconSuccess) iconSuccess.style.display = 'block';
+    if (type === 'error' && iconError) iconError.style.display = 'block';
+    if (type === 'network' && iconNetwork) iconNetwork.style.display = 'block';
 
-    titleEl.innerText = title;
-    descEl.innerText = desc;
+    if (titleEl) titleEl.innerText = title;
+    if (descEl) descEl.innerText = desc;
 
     modal.style.display = 'flex';
     setTimeout(() => {
@@ -75,66 +83,76 @@ document.addEventListener('keydown', function(e) {
     }
 });
 
-// Логика отправки формы
-document.addEventListener('DOMContentLoaded', function() {
+// Отправка формы
+function initForm() {
     const form = document.getElementById('sasLeadForm');
-    const submitBtn = document.getElementById('sasLeadSubmitBtn');
+    if (!form) return;
 
-    if (form) {
-        form.addEventListener('submit', function(e) {
-            e.preventDefault();
+    form.addEventListener('submit', function(e) {
+        e.preventDefault(); // Блокируем стандартную отправку
 
-            // Включаем состояниe загрузки (блокируем кнопку + крутим бублик)
+        const submitBtn = document.getElementById('sasLeadSubmitBtn');
+        if (submitBtn) {
             submitBtn.disabled = true;
             submitBtn.classList.add('loading');
+        }
 
-            const formData = new FormData(form);
-            const object = Object.fromEntries(formData);
+        const formData = new FormData(form);
+        const payload = {
+            name: formData.get('name') ? formData.get('name').trim() : '',
+            contact: formData.get('contact') ? formData.get('contact').trim() : '',
+            message: formData.get('message') ? formData.get('message').trim() : ''
+        };
 
-            fetch('https://api.web3forms.com/submit', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'Accept': 'application/json'
-                },
-                body: JSON.stringify(object)
-            })
-            .then(async (response) => {
-                // Закрываем модалку с формой
-                closeLeadModal();
+        fetch(YANDEX_FUNCTION_URL, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        })
+        .then(async (response) => {
+            const data = await response.json().catch(() => ({}));
+            closeLeadModal();
 
-                setTimeout(() => {
-                    if (response.status === 200) {
-                        form.reset();
-                        openStatusModal(
-                            'success', 
-                            'Заявка успешно отправлена!', 
-                            'Спасибо! Мы свяжемся с вами в ближайшее время.'
-                        );
-                    } else {
-                        openStatusModal(
-                            'error', 
-                            'Ошибка отправки', 
-                            'Не удалось отправить форму. Попробуйте позже.'
-                        );
-                    }
-                }, 300);
-            })
-            .catch(() => {
-                closeLeadModal();
-                setTimeout(() => {
+            setTimeout(() => {
+                if (response.ok && data.status === 'ok') {
+                    form.reset();
                     openStatusModal(
-                        'network', 
-                        'Сбой сети', 
-                        'Проверьте подключение к интернету и повторите попытку.'
+                        'success', 
+                        'Заявка успешно отправлена!', 
+                        'Спасибо! Мы свяжемся с вами в ближайшее время.'
                     );
-                }, 300);
-            })
-            .finally(() => {
-                // Снимаем блокировку с кнопки
+                } else {
+                    openStatusModal(
+                        'error', 
+                        'Ошибка отправки', 
+                        data.message || 'Не удалось отправить форму. Попробуйте позже.'
+                    );
+                }
+            }, 300);
+        })
+        .catch(() => {
+            closeLeadModal();
+            setTimeout(() => {
+                openStatusModal(
+                    'network', 
+                    'Сбой сети', 
+                    'Проверьте подключение к интернету и повторите попытку.'
+                );
+            }, 300);
+        })
+        .finally(() => {
+            if (submitBtn) {
                 submitBtn.disabled = false;
                 submitBtn.classList.remove('loading');
-            });
+            }
         });
-    }
-});
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initForm);
+} else {
+    initForm();
+}

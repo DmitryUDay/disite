@@ -69,17 +69,31 @@
     <div id="preloader">
         <div class="spinner"></div>
     </div>
-    <div class="shapka">
+    <!-- 1. ФАНТОМ (Идет первым в потоке, резервирует физическое место) -->
+    <div class="shapka shapka-phantom" aria-hidden="true">
+        <div class="burger">
+            <span></span><span></span><span></span>
+        </div>
+        <img src="mamka/exampleLogo.webp" alt="" width="10%">
+        <div class="selfs">
+            <a class="filling">Разработка сайтов</a>
+            <a class="filling">Облако UCloud</a>
+            <a class="filling">Помощь</a>
+        </div>
+        <div>
+            <div><div class="vib">Обсудить проект</div></div>
+        </div>
+    </div>
+
+    <!-- 2. НАСТОЯЩАЯ ФИКСИРОВАННАЯ ШАПКА (Летает сверху) -->
+    <div class="shapka shapka-fixed">
         <div class="burger" id="burger">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
         </div>
         <img src="mamka/exampleLogo.webp" alt="логотип disite" width="10%">
         <div class="selfs">
             <a href="index.html" class="filling">Разработка сайтов</a>
             <a href="UCloudHost.html" class="filling">Облако UCloud</a>
-            <!-- <a onclick="openWizard(); return false;" class="filling">Мастер настроек</a> -->
             <a onclick="openContactSphere(); return false;" class="filling">Помощь</a>
         </div>
         <div>
@@ -115,6 +129,8 @@
                 <h1 id="matildochka" style="font-size: 30px; height: 80px;">
                     Создаем сайты, которые <br><span class="typing-text">приносят прибыль бизнесу</span><span class="typing-cursor">|</span>
                 </h1>
+                <br>
+                <br>
                 <br>
                 <p style="font-size: 20px; color: #3b3b3b;">Переносим ваш бизнес в интернет: с современным дизайном и технологиями, которые работают на вас.</p>
                 <br>
@@ -534,8 +550,8 @@
     <br>
     <br>
     <br>
-    <h2 align="center">Disite — быстрая разработка сайтов для старта бизнеса</h2>
-    <p align="center">Проект команды UDay. Создаем простые, быстрые и недорогие сайты, которые сразу готовы приводить вам клиентов. Никакой переплаты за лишние функции.</p>
+    <h2 align="center" class="padaMar">Disite - быстрая разработка сайтов для старта бизнеса</h2>
+    <p align="center" class="padaMar">Проект команды UDay. Создаем простые, быстрые и недорогие сайты, которые сразу готовы приводить вам клиентов. Никакой переплаты за лишние функции.</p>
 
     <div style="margin: 70px 25px 0 25px;">
 
@@ -794,45 +810,46 @@
     <h2 style="margin: 0 0 15px 0; color: #222;">Заказать сайт</h2>
     
     <form id="sasLeadForm" autocomplete="off">
-      <input type="hidden" name="access_key" value="0cb43c9e-1df0-4f58-82f3-de08295cbde3">
+        <div class="sas-lead-group">
+            <input type="text" id="sasName" name="name" placeholder=" " required>
+            <label for="sasName">Ваше имя</label>
+        </div>
 
-      <div class="sas-lead-group">
-        <input type="text" id="sasName" name="name" placeholder=" " required>
-        <label for="sasName">Ваше имя</label>
-      </div>
+        <div class="sas-lead-group">
+            <input type="text" id="sasContact" name="contact" placeholder=" " required>
+            <label for="sasContact">Телефон / Telegram / Email</label>
+        </div>
 
-      <div class="sas-lead-group">
-        <input type="text" id="sasContact" name="contact" placeholder=" " required>
-        <label for="sasContact">Телефон / Telegram / Email</label>
-      </div>
+        <div class="sas-lead-group">
+            <textarea id="sasMessage" name="message" rows="3" placeholder=" "></textarea>
+            <label for="sasMessage">Пожелания к проекту</label>
+        </div>
 
-      <div class="sas-lead-group">
-        <textarea id="sasMessage" name="message" rows="3" placeholder=" "></textarea>
-        <label for="sasMessage">Пожелания к проекту</label>
-      </div>
-
-      <button type="submit" id="sasLeadSubmitBtn" class="sas-lead-submit">
-        <span class="btn-text">Отправить заявку</span>
-        <span class="btn-spinner"></span>
-      </button>
-      <p class="policySendii">Нажимая кнопку «Отправить заявку», вы даёте согласие на обработку своих персональных данных в соответствии с <a href="https://dmitryuday.github.io/UDay/pdf/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0Disite.pdf">Политикой конфиденциальности</a></p>
+        <button type="submit" id="sasLeadSubmitBtn" class="sas-lead-submit">
+            <span class="btn-text">Отправить заявку</span>
+            <span class="btn-spinner"></span>
+        </button>
+        <p class="policySendii">
+            Нажимая кнопку «Отправить заявку», вы даёте согласие на обработку своих персональных данных в соответствии с 
+            <a href="https://dmitryuday.github.io/UDay/pdf/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0Disite.pdf" target="_blank">Политикой конфиденциальности</a>
+        </p>
     </form>
 
     <div class="buttonSocial">
       <div class="btnSocSend">
-        <a href="https://t.me/Manager_Disite"><img src="mamka/social/tgIcon.webp" alt="" class="whiteIcons"></a>
+        <a href="https://t.me/Manager_Disite"><img src="mamka/social/tgIcon.webp" alt="TG" class="whiteIcons"></a>
       </div>
       <div class="btnSocSend">
-        <a href="https://max.ru/join/bd5VgkCYsEJRKg8mtF-tIuv-vICw0paNbUig97ygRlk"><img src="mamka/social/maxim.webp" alt="" class="whiteIcons"></a>
+        <a href="https://max.ru/join/bd5VgkCYsEJRKg8mtF-tIuv-vICw0paNbUig97ygRlk"><img src="mamka/social/maxim.webp" alt="Max" class="whiteIcons"></a>
       </div>
       <div class="btnSocSend">
-        <a href="https://vk.ru/disite_studio"><img src="mamka/social/vkIcon.webp" alt="" class="whiteIcons"></a>
+        <a href="https://vk.ru/disite_studio"><img src="mamka/social/vkIcon.webp" alt="VK" class="whiteIcons"></a>
       </div>
       <div class="btnSocSend">
-        <a href="https://wa.me/79881892838"><img src="mamka/social/wakawaka.webp" alt="" class="whiteIcons"></a>
+        <a href="https://wa.me/79881892838"><img src="mamka/social/wakawaka.webp" alt="WA" class="whiteIcons"></a>
       </div>
       <div class="btnSocSend">
-        <a href="mailto:disitedigitalstudio@gmail.com"><img src="mamka/social/email.webp" alt="" class="whiteIcons"></a>
+        <a href="mailto:disitedigitalstudio@gmail.com"><img src="mamka/social/email.webp" alt="Email" class="whiteIcons"></a>
       </div>
     </div>
   </div>
@@ -842,7 +859,7 @@
 <div id="sasStatusModalOverlay" class="sas-lead-overlay">
   <div class="sas-lead-content sas-status-content">
     <button onclick="closeStatusModal()" class="sas-lead-close">&times;</button>
-    
+
     <!-- Иконка Успеха -->
     <div id="statusIconSuccess" class="status-icon icon-success" style="display: none;">
       <svg viewBox="0 0 52 52">
@@ -880,7 +897,7 @@
     <div class="sas-modal-content">
         <span class="sas-close" id="rekvizityClose">&times;</span>
         <h2 id="rekvizityTitle" style="color: #222; margin-bottom: 20px;">Реквизиты студии</h2>
-        
+
         <div class="contanter">
             <div class="lineDesizgnRequiz">
                 <p style="margin: 5px 0; color: #333;"><strong>Самозанятый</strong> Южаков Дмитрий Евгеньевич</p>
