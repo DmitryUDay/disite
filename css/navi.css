@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Manrope", sans-serif;
+    overflow-x: hidden;
+}
+
+#mobileNavi{
+    display: none;
+}
+
+.mediaBanner{
+    display: flex;
+    background-color: #002d5e;
+    width: 100%;
+    justify-content: center;
+    z-index: 100;
+}
+
+.mediaBanner img{
+    width: 40px;
+    height: 40px;
+}
+
+.mediaBanner p{
+    font-size: 20px;
+    color: white;
+    padding: 10px;
+}
+
+
+
+#decorateNONE{
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+}
+
+
+.toptapNavi{
+    top: 0;
+    left: 50%;
+    z-index: 1001;
+    width: 100%;
+}
+
+.naviBar{
+    position: fixed;
+    overflow: visible;
+    transform: translate(-50%);
+    background-color: #0018308f;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 100;
+    width: 100%;
+    top: 0;
+    left: 50%;
+    padding: 20px 100px;
+    display: flex;
+    align-items: center;
+    
+}
+
+
+.contentishe{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 100px;
+    justify-content: space-between;
+    overflow: visible;          /* <-- добавить */
+
+    
+}
+
+
+.disiteNavi {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    text-decoration: none;
+    overflow: visible;          /* <-- добавить */
+}
+
+.disiteNavi img {
+    width: 50px;
+    transition: all 0.2s;
+    overflow: visible;          /* <-- добавить */
+    position: relative;         /* <-- добавить */
+    z-index: 10;                /* <-- добавить */
+}
+
+.disiteNavi img:hover {
+    transform: scale(1.1);
+    z-index: 100;               /* <-- поверх всего */
+}
+
+
+
+
+.disiteNavi p{
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.bnrr{
+    position: relative;
+    width: 100%;
+}
+
+.mainMenu{
+    height: auto;
+    overflow: visible;
+}
+
+.mainMenu a{
+    overflow: visible;
+    position: relative;
+    text-decoration: none;
+    color: inherit;
+    transition: color .3s ease;
+    color: white;
+    font-size: 25px;
+    display: inline-block;
+    margin-right: 40px;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.mainMenu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background: currentColor;
+    transform: scaleX(0);
+    color: #19E2EA;
+    transform-origin: right;
+    transition: transform .35s cubic-bezier(.4, 0, .2, 1);
+}
+
+.mainMenu a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+
+.btnSasi{
+    display: inline-block;
+    background-color: #19E2EA;
+    border-radius: 30px;
+    font-size: 20px;
+    padding: 5px 30px;
+    color: black;
+    text-decoration: none;
+    font-weight: 400;
+    transition: box-shadow .3s ease, transform .3s ease;
+}
+
+
+
+
+
+
+::-webkit-scrollbar {
+  width: 10px;               /* ширина вертикального */
+  height: 10px;              /* высота горизонтального */
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e2e;       /* фон дорожки */
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7c3aed, #ec4899);
+  border-radius: 10px;
+  border: 2px solid #1e1e2e; /* отступ внутри */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #9333ea, #f43f5e);
+}
+
+/* Для Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #19E2EA #002d5e;
+}
+
+
+
+
+
+
+
+
+
+.burger {
+  width:40px;
+  height:40px;
+  border:none;
+  background: none;
+  border-radius:6px;
+  cursor:pointer;
+  z-index:1001;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:5px;
+}
+.burger span {
+  width:30px;
+  height:4px;
+  border-radius: 10px;
+  background:#fff;
+  transition: transform .3s, opacity .3s;
+}
+
+.menu {
+    position:fixed;
+    top:0;
+    left:0;
+    width:260px;
+    height:100%;
+    background-color: #001830b6;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color:#fff;
+    padding:80px 20px 20px;
+    transform:translateX(-100%);
+    transition:transform .35s ease;
+    z-index:1000;
+}
+
+.menu hr{
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.399);
+}
+.menu.open { transform:translateX(0); }
+.menu a {
+  display:block; color:#fff; text-decoration:none;
+  padding:12px 0; font-size:18px;
+  border-bottom:1px solid #333;
+}
+
+.overlay {
+  position:fixed; inset:0;
+  background:rgba(0,0,0,.5);
+  opacity:0; visibility:hidden;
+  transition:opacity .35s;
+  z-index:999;
+}
+.overlay.active { opacity:1; visibility:visible; }
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    #pcNavi{
+        display: none;
+    }
+    #mobileNavi{
+        display: block;
+    }
+
+    .naviBar{
+        z-index: 100;
+        width: 95%;
+        top: 10px;
+        padding: 10px 20px;
+        justify-content: space-between;
+        border-radius: 50px;
+
+
+        background-color: #01336667;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    .logoSlogan{
+        font-size: 30px;
+        font-weight: 700;
+        color: white;
+    }
+
+    .naviBar img{
+        width: 50px;
+    }
+
+    .btnSasi{
+        font-size: 15px;
+        padding: 5px;
+    }
+
+    .burger {
+        width:50px;
+        height:50px;
+        border-radius: 50px;
+        background-color: white;
+    }
+
+    .burger span {
+        background: #001B32;
+    }
+
+
+}

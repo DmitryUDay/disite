@@ -1,0 +1,225 @@
+body{
+    background-color: #F3F3F3;
+}
+
+.toSelfs{
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+    padding-top: 110px;
+    font-size: 25px;
+    gap: 5px;
+}
+
+.endPoints{
+    color: #0E8D9B;
+}
+
+.imagaPlatforms{
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+.uniPlatform{
+    padding-top: 40px;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+}
+
+
+
+.btns a{
+    display: inline-block;
+    border-radius: 50px;
+    border: none;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 600;
+    padding: 10px 40px;
+}
+
+.btns{
+    margin-top: 20px;
+    flex-direction: column;
+}
+
+.button1Content{
+    font-size: 25px;
+    font-weight: 600;
+    color: #00162B;
+    border-radius: 30px;
+    padding: 10px 60px;
+    background-color: #19E2EA;
+    border: none;
+    transition: all 0.2s;
+}
+
+.button2Content{
+    margin-left: 20px;
+    font-size: 25px;
+    font-weight: 600;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 60px;
+    background-color: #19E2EA3D;
+    border: none;
+    transition: all 0.2s;
+}
+
+
+.button1Content:hover, .btnSujProject:hover{
+    background-color: #19e3ea9e;
+    
+}
+
+.button2Content:hover, .btnZvonok:hover{
+    background-color: #19e3ea27;
+    
+}
+
+
+.aboutSites{
+    margin: 0 50px;
+    padding: 40px;
+    color: white;
+    background-color: #001B32;
+    border-radius: 20px;
+}
+
+
+.aboutSites h1 {
+    width: 70%;
+}
+
+.aboutSites p{
+    width: 70%;
+    padding: 20px 0;
+}
+
+
+
+
+.projectCardFlexType{
+    display: flex;
+    gap: 10px;
+}
+
+.typefication{
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #19E2EA;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.typefication:hover{
+    border: 1px solid #19E2EA;
+    color: rgb(0, 0, 0);
+    background-color: #19E2EA;
+}
+
+
+
+.card{
+    background-color: #DBDBDB;
+    border-radius: 30px;
+    padding: 20px;
+    width: 30%;
+}
+
+.cardNumSphere{
+    background-color: #80808073;
+    color: white;
+    width: 40px;
+    font-weight: 800;
+    height: 40px;
+    padding: 0;              /* ← убрать 10px */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    line-height: 1;          /* ← чтобы цифра не добавляла высоту */
+    flex-shrink: 0;          /* ← чтобы не сжимался во flex-контейнере */
+}
+
+.tasks{
+    margin: 90px 40px 50px 50px;
+    color: #0E8D9B;
+}
+
+.flexCards{
+    margin: 0 50px;
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.cardZaglav{
+    color: #001A30;
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+.cardTextContent{
+    font-size: 16px;
+    color: #565656;
+    margin-top: 20px;
+}
+
+
+.disignFlex{
+    gap: 20px;
+    width: 100%;
+    margin: 20px 50px;
+    display: flex;
+    align-items: center;
+}
+
+.leftRule{
+    width: 50%;
+}
+
+
+.leftRule{
+    font-weight: 600;
+}
+
+.leftRule p{
+    font-size: 25px;
+}
+
+
+.twoSphere{
+    display: flex;
+    gap: 10px;
+    margin: 10px 0px;
+    margin-top: 20px;
+}
+
+.Sphere{
+    width: fit-content;
+    border-radius: 50px;
+    background-color: #DBDBDB;
+    color: black;
+    padding: 5px 20px;
+}
+
+#blat{
+    color: #0E8D9B;
+}
+
+.rightRule{
+    width: 50%;
+}
+
+.rightRule img{
+    width: 80%;
+}
+
+.hren{
+    width: 50%;
+}

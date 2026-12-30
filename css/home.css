@@ -1,0 +1,1407 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+#snowCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+
+body{
+    background-color: white;
+}
+
+html{
+    scroll-behavior: smooth;
+    
+}
+
+#onlyPhone{
+    display: none;
+}
+
+#hide{
+    display: flex;
+}
+
+
+.touch{
+    cursor: pointer;
+}
+
+
+
+.projectCardLink {
+    display: block;          /* или flex/grid — как у .projectCard */
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+    height: 100%;
+}
+
+
+.hideDecorate{
+    text-decoration: none;
+}
+
+
+
+.spiska{
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: white;
+}
+
+.sphereLI{
+    width: 5px;
+    height: 5px;
+    flex-shrink: 0;
+    border-radius: 50px;
+    background-color: white;
+}
+
+.bannerContent{
+    display: flex;
+    align-items: center;
+    padding: 10px 80px;
+}
+
+.contentBanr{
+    position: absolute;
+    top: 20%;
+}
+
+.leftContent{
+    width: 50%;
+}
+.rightContent{
+    width: 50%;
+}
+
+
+.content1{
+    color: #19E2EA94;
+    font-weight: 800;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.content2{
+    font-size: 64px;
+    font-weight: 800;
+    color: white;
+}
+
+.content3{
+    font-size: 64px;
+    font-weight: 800;
+    color: #19E2EA;
+}
+
+.content4{
+    font-weight: 600;
+    font-size: 25px;
+    color: white;
+}
+
+
+
+
+/* НОВЫЙ БАНЕР */
+.flexkeks{
+    display: flex;
+    padding: 50px;
+    padding-top: 110px;
+}
+
+.banContent{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#00162A, #002445);
+}
+
+/* НОВЫЙ БАНЕР */
+
+#rotator{
+    height: 100px;
+}
+
+#rotator::after {
+    content: "";
+}
+
+
+
+
+
+.primuch{
+    margin: 20px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.prim{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.prim p{
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.imageContainerBanner {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.bannerImage{
+    width: 100%;
+    height: 100vh;
+}
+
+.usProject{
+    padding: 0 80px;
+}
+
+.allProjectFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.portfolio{
+    margin-top: 50px;
+    color: #0E8D9B;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.newsProject{
+    margin-top: 15px;
+    color: #001A30;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.allProj{
+    color: #001B32;
+    font-size: 25px;
+    font-weight: 500;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.haFlex{
+    display: flex;
+    gap: 5px;
+    width: 55%;
+    height: 100%;
+    flex-wrap: wrap;
+
+}
+
+.haFlex h2{
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.ha2_1{
+    color: black;
+}
+.ha2_2{
+    color: #0E8D9B;
+}
+
+
+.opiska{
+    margin-top: 25px;
+    color: #707070;
+    font-size: 25px;
+    font-weight: 600;
+    width: 55%;
+}
+
+.arrow {
+  border: solid black;
+  border-width: 0 10px 10px 0;
+  display: inline-block;
+  padding: 10px;
+}
+
+.right {
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+
+
+.lineWorks{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.works{
+    width: 250px;
+    height: auto;
+    background-color: #D2D2D2;
+    padding: 25px;
+    border-radius: 30px;
+}
+
+.imagaga{
+    display: block;
+    margin: 20px auto;
+
+
+}
+
+
+
+.projectCard{
+    background-color: #D2D2D2;
+    border-radius: 20px;
+    flex: 1;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s;
+}
+
+.projectCardIMAGA{
+    width: 100%;
+    transition: all 0.3s;
+}
+
+
+.projectCardFlexType{
+    display: flex;
+    gap: 10px;
+}
+
+.typefication{
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #19E2EA;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.typefication:hover{
+    border: 1px solid #19E2EA;
+    color: rgb(0, 0, 0);
+    background-color: #19E2EA;
+}
+
+.bottomContent{
+    background-color: #00172C;
+    padding: 20px;
+    border-radius: 0 0 20px 20px;
+    flex: 1;
+}
+
+.projectCardHeading{
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: white;
+}
+.projectCardTextus{
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 20px;
+    color: white;
+}
+
+.twoCardContainer{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.threeCardContainer{
+    margin-top: 20px;
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    align-items: stretch;
+    justify-content: center;
+}
+
+
+#fiftin{
+    width: 50%;
+}
+
+
+
+
+
+
+
+
+
+.etap{
+    color: #717171;
+    font-size: 25px;
+    font-weight: 700;
+}
+.glav{
+    color: #001A30;
+    font-size: 25px;
+    font-weight: 700;
+}
+.opipiska{
+    margin-top: 15px;
+    color: #565656;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.uslug{
+    background: linear-gradient(0.74deg, #00162A -2.68%, #002445 78.71%);
+    padding: 50px 80px;
+}
+
+.flexer{
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+    justify-content: space-between;
+}
+.flexer p{
+    color: #19E2EA;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+
+
+
+/* CARD USLUG */
+
+.cardan{
+    background-color: #00172B;
+    width: 30%;
+    color: white;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.cardanContainerImg{
+    width: 100%;
+    background-color: #002241;
+    text-align: center;
+    overflow: hidden;
+}
+
+.cardanImaga{
+    width: 70%;
+    transition: all 0.3s;
+    
+}
+
+.cardanTxtContent{
+    padding: 15px 0;
+    padding-left: 40px;
+    padding-right: 20px;
+}
+
+.cardanGlav{
+    font-size: 25px;
+    font-weight: 800;
+    color: white
+}
+
+.cardanDescry{
+    margin: 30px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.cardanPricerAndSrok{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.cardanPrice{
+    color: #19E2EA;
+}
+
+.cardanSrok{
+    width: fit-content;
+    padding: 5px 20px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+.cardanHref{
+    text-decoration: none;
+    display: inline-flex;
+    width: fit-content;
+}
+
+.cardanFlexers{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+
+.cardanHoverageSelfer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+.cardanColorPlay {
+    width: 30px;
+    height: 30px;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transform-origin: center center;
+    transform: rotate(0deg);
+    transition: transform 0.3s ease, color 0.3s ease;
+    position: relative;
+}
+
+.cardanColorPlay::before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    border-left: 9px solid white;   /* цвет стрелки */
+    /* небольшой сдвиг вправо, чтобы визуально центр треугольника
+       совпал с центром круга (у треугольника центр тяжести левее) */
+    margin-left: 3px;
+}
+
+
+
+.cardanCardSelfs:hover .cardanColorPlay {
+    border: 3px solid #19E2EA;
+    transform: rotate(-50deg);
+    box-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.04),
+        0 4px 8px rgba(0, 0, 0, 0.04),
+        0 16px 32px rgba(0, 0, 0, 0.08);
+
+}
+
+.cardanCardSelfs:hover .cardanColorPlay::before{
+    border-left: 9px solid #19E2EA;   /* цвет стрелки */
+}
+
+
+
+
+.cardanCardSelfs:hover .cardan {
+    transform: translateY(-4px);
+}
+
+.cardanCardSelfs:hover .cardanImaga {
+    transform: scale(1.03);
+}
+.projectCard:hover{
+    transform: translateY(-4px);
+}
+
+.projectCard:hover .projectCardIMAGA {
+    transform: scale(1.03);
+}
+
+
+
+
+
+.cardanSelfer{
+    text-decoration: none;
+}
+
+
+
+
+.cardanCardSelfs{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+
+.cardanCardSelfs .cardan{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cardanTxtContent{
+    padding: 15px 0;
+    padding-left: 40px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.cardanPricerAndSrok{
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+
+
+
+
+#oldPrice{
+    font-size: 20px;
+    position: relative;
+    display: inline-block;
+    color: #999;
+}
+
+#oldPrice::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -4px;
+  right: -4px;
+  height: 2px;
+  background: #e74c3c;
+  transform: translateY(-50%) rotate(-7deg);
+  transform-origin: center;
+  border-radius: 2px;
+}
+
+.skidka{
+    color: #e74c3c;
+    font-weight: 700;
+}
+
+
+.cardanSkidochka{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+
+/* CARD USLUG */
+
+
+.zvonok{
+    margin-top: 100px;
+    padding: 40px 45px;
+    background: #00000033;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.gotovObsudd{
+    color: #19E2EA;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.rasskajite{
+    margin-top: 20px;
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+}
+
+
+.skyButton{
+    transition: box-shadow .3s ease, transform .3s ease;
+    will-change: transform, box-shadow;
+}
+
+/* hover — общий, но с учётом формы */
+.skyButton:hover{
+    box-shadow: 0 10px 30px rgba(25, 226, 234, 0.65);
+    transform: translateY(-2px);
+}
+.skyButton:active{
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(25, 226, 234, 0.4);
+}
+
+
+
+.btns a{
+    display: inline-block;
+    border-radius: 50px;
+    border: none;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 600;
+    padding: 10px 40px;
+}
+
+.btns{
+    margin-top: 20px;
+    flex-direction: column;
+}
+
+.button1Content{
+    font-size: 25px;
+    font-weight: 600;
+    color: #00162B;
+    border-radius: 30px;
+    padding: 10px 60px;
+    background-color: #19E2EA;
+    border: none;
+    transition: all 0.2s;
+}
+
+.button2Content{
+    margin-left: 20px;
+    font-size: 25px;
+    font-weight: 600;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 60px;
+    background-color: #19E2EA3D;
+    border: none;
+    transition: all 0.2s;
+}
+
+
+.button1Content:hover, .btnSujProject:hover{
+    background-color: #19e3ea9e;
+    
+}
+
+.button2Content:hover, .btnZvonok:hover{
+    background-color: #19e3ea27;
+    
+}
+
+
+
+
+
+.btnSujProject{
+    width: fit-content;
+    color: black;
+    background-color: #19E2EA;
+    transition: all 0.2s;
+}
+.btnZvonok{
+    margin-left: 20px;
+    width: fit-content;
+    color: white;
+    background-color: #19E2EA3D;
+    box-shadow: 0px 4px 4px 0px #FFFFFF40 inset;
+    transition: all 0.2s;
+}
+
+
+/* CALCULATOR */
+.contentCalculator{
+    display: flex;
+    padding: 100px;
+}
+.textCalc{
+    /* height: 100px; */
+    width: 50%;
+    padding-right: 60px;
+}
+
+.textCalc h2{
+    font-size: 30px;
+    color: #0E8D9B;
+}
+
+.prStoim{
+    font-size: 35px;
+}
+
+.her{
+    height: 4px;
+    background-color: black;
+    margin: 20px 0;
+}
+
+.opiskaka{
+    font-size: 20px;
+    color: #717171;
+    font-weight: 700;
+}
+
+
+.basePricec{
+    color: #00172C;
+    font-size: 20px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+
+
+
+
+
+.interactiveCalc{
+    width: 50%;
+    height: auto;
+}
+
+
+
+
+
+.dancarCarCar{
+    background: #001A30DB;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 5px 20px;
+    color: white;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.dancarCarCar:hover{
+    background: #024076db;
+    
+}
+
+
+.podval{
+    padding: 50px 80px;
+    background-color: #001B32;
+}
+
+.aboutStudios{
+    height: 100%;
+}
+
+.imageContentAbout{
+    width: 50%;
+}
+.imageContentAbout img{
+    width: 100%;
+}
+
+.aboutus{
+    display: flex;
+    align-items: center;
+}
+
+.textContentAbout{
+    width: 50%;
+}
+
+.aboutPtext{
+    font-size: 20px;
+    padding: 30px 0;
+    color: white;
+}
+
+.weeFlex{
+    display: flex;
+    gap: 5px;
+}
+
+.weeFlex h2{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+#twTXT{
+    color: #19E2EA;
+}
+#onTXT{
+    color: white;
+}
+
+
+
+
+/* CARD ABOUT WEEE */
+.selfAbout{
+    color: #767676;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: fit-content;
+    margin-top: 30px;
+}
+
+.selfAbout img{
+    width: 20px;
+    height: 20px;
+}
+
+.abatash{
+    font-size: 35px;
+    font-weight: 700;
+    color: #19E2EA;
+}
+
+.leftCardAbout{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 5px;
+}
+
+.threeCardAbout{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 235px;
+    overflow: hidden;
+}
+
+.cardAboutWeeFlex{
+    cursor: pointer;
+    display: flex;
+    gap: 20px;
+    background-color: #D2D2D2;
+    width: fit-content;
+    padding: 20px;
+    transition: all 0.2s;
+    border-radius: 30px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+
+.cardAboutWeeFlex:hover{
+    transform: translateX(-2px);
+}
+
+.cardAboutWeeFlex h2{
+    color: #001B32;
+    font-size: 20px;
+    font-weight: 700;
+}
+.cardAboutWeeFlex p{
+    color: #565656;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.cardAboutWeeFlex img{
+    width: 30%;
+    height: 100%;
+}
+
+
+.rightCardAbout{
+    background-color: #D2D2D2;
+    height: 100%;
+    border-radius: 30px;
+    width: 230px;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    transition: all 0.2s;
+}
+
+.rightCardAbout:hover{
+    transform: translateX(2px);
+}
+
+.rightCardAbout h2{
+    color: #001B32;
+    font-size: 20px;
+    font-weight: 700;
+}
+.rightCardAbout p{
+    color: #565656;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+
+/* CARD ABOUT WEEE */
+
+
+/* VOPROSIKI */
+
+.faQ{
+    color: white;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.txtVoprCard{
+    color: white;
+}
+
+.vopr{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.voprContent{
+    width: 50%;
+}
+
+.glavVoprCard{
+    color: #19E2EA;
+    margin-bottom: 20px;
+}
+
+.cardVopr{
+    box-shadow: 0px 4px 4px 2px #FFFFFF40 inset;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.cardVopr:hover{
+    transform: translateY(-2px);
+}
+
+/* VOPROSIKI */
+
+
+
+
+
+@media (max-width: 768px) {
+    .imageContainerBanner {
+        height: 100vh;
+    }
+
+    .flexkeks{
+        display: flex;
+        padding: 20px;
+        padding-top: 100px;
+    }
+
+
+
+    .content1{
+        font-size: 15px;
+    }
+
+
+    .content2, .content3{
+        font-size: 30px;
+    }
+
+    .content4{
+        margin-top: 10px;
+        font-size: 15px;
+        width: 90%;
+    }
+
+    .bannerContent{
+        padding: 5px 20px;
+    }
+
+    .leftContent{
+        width: 100vw;
+    }
+
+    .rightContent{
+        display: none;
+    }
+
+    .btns{
+        margin-top: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        display: flex;
+    }
+
+    .btns a{
+        font-size: 25px;
+        padding: 5px 20px;
+    }
+
+    .btnZvonok{
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .primuch{
+        margin-top: 20px;
+        padding: 10px 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+    .prim{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .prim img{
+        width: 40px;
+        height: 40px;
+    }
+    .prim p{
+        color: white;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .contentBanr{
+        top: 15%;
+    }
+
+
+
+
+
+
+
+
+
+    .usProject{
+        padding: 20px;
+    }
+
+    .uslug{
+        padding: 20px;
+        padding-top: 1px;
+    }
+
+    .portfolio{
+        font-size: 20px;
+        margin-top: 50px;
+    }
+    .newsProject{
+        font-size: 30px;
+    }
+
+    .allProj{
+        display: flex;
+        width: fit-content;
+        margin-left: auto;
+    }
+
+    .cardsLine{
+        width: 100%;
+        margin-top: 20px;
+        gap: 50px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+
+    .typeSites{
+        font-size: 13px;
+        font-weight: 700;
+        border-radius: 50px;
+        padding: 5px 10px;
+    }
+
+
+    #onlyPhone{
+        display: block;
+    }
+
+    #hide{
+        display: none;
+    }
+
+    .haFlex{
+        width: 100%;
+
+    }
+
+    .haFlex h2{
+        font-size: 30px;
+    }
+
+    .opiska{
+        font-size: 20px;
+        font-weight: 600;
+        width: 100%;
+    }
+
+    .weeFlex h2{
+        font-size: 30px;
+        flex-wrap: wrap;
+    }
+
+    #oneTXT, #twoTXT{
+        display: none;
+    }
+
+    .digitalResh{
+        font-size: 25px;
+    }
+
+    .cardan{
+        width: 100%;
+    }
+
+    .cardanCardSelfs{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+    }
+
+    .button2Content{
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    
+    #oldPrice{
+        font-size: 15px;
+        position: relative;
+        display: inline-block;
+        color: #999;
+    }
+
+    .cardanTxtContent{
+        padding: 15px 0;
+        padding-left: 40px;
+        padding-right: 20px;
+    }
+
+
+    .gotovObsudd{
+        font-size: 30px;
+    }
+
+    .zvonok{
+        margin-top: 50px;
+        padding: 20px 20px;
+    }
+
+    .rasskajite{
+        margin-top: 10px;
+        font-size: 20px;
+    }
+
+    .podval{
+        padding: 50px 20px;
+        width: 100%;
+        background-color: #ffffff;
+        color: black;
+    }
+
+    #onTXT{
+        color: black;
+        font-size: 30px;
+    }
+    
+    #twTXT{
+        color: #0E8D9B;
+        font-size: 30px;
+    }
+    
+
+    .weeFlex{
+        width: 100%;
+    }
+    
+    .abatash{
+        margin-bottom: 30px;
+        color: #0E8D9B;
+    }
+
+    .textContentAbout{
+        width: 100%;
+    }
+
+    .aboutus{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .aboutPtext{
+        font-size: 20px;
+        padding: 30px 0;
+        color: black;
+    }
+
+    .threeCardAbout{
+        display: flex;
+        gap: 20px;
+        height: 100%;
+        flex-direction: column;
+    }
+
+    .threeCardAbout{
+        display: none;
+    }
+
+
+    .cardAboutWeeFlexPhone{
+        background-color: #D2D2D2;
+        margin-top: 20px;
+        padding: 30px;
+        display: flex;
+        align-items: center;
+        border-radius: 20px;
+        box-sizing: border-box;
+        gap: 20px;
+    }
+
+    .cardAboutWeeFlexPhone img{
+        width: 60%;
+    }
+
+    .cardAboutWeeFlexPhone h2{
+        color: #001B32;
+        font-size: 20px;
+    }
+    .cardAboutWeeFlexPhone p{
+        font-size: 15px;
+    }
+
+    .faQ{
+        color: rgb(14, 9, 9);
+        font-size: 35px;
+        font-weight: 700;
+        margin: 20px 0;
+        margin-top: 25px;
+    }
+
+    .vopr{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .voprContent{
+        width: 100%;
+    }
+
+    .cardVopr{
+        width: 100%;
+        background-color: #001b32d8;
+        margin: 0;
+        margin-bottom: 20px;
+    }
+
+    .twoCardContainer, .threeCardContainer{
+        flex-direction: column;
+    }
+
+    .projectCard{
+        width: 100%;
+    }
+
+    #fiftin{
+        width: 100%;
+    }
+
+    .projectContainer{
+        margin-top: 30px;
+    }
+
+    .projectCardFlexType{
+        width: 95%;
+    }
+
+    .projectCardHeading{
+        width: 95%;
+        font-size: 20px;
+    }
+
+    .opiskaka, .her{
+        display: none;
+    }
+
+    .basePricec{
+        font-size: 18px;
+        color: black;
+        font-weight: 500;
+    }
+
+
+
+    #postotit1, #postotit2, #onlyPhone{
+        font-size: 25px;
+    }
+    .haFlex, .digitalResh{
+        margin-top: 10px;
+    }
+
+
+
+
+    /* заголовки */
+    #portfolio, #process, #port, #calculatorar, #ostudios, #fuckyou{
+        font-size: 30px;
+        color: #0E8D9B;
+    }
+
+    /* Подзаголовки */
+    #svejachok, #piimernoPrice{
+        margin-top: 10px;
+        font-size: 25px;
+        font-weight: 600;
+        color: #000000;
+    }
+
+    #rotator{
+        height: 50px;
+    }
+
+
+
+}

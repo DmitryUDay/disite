@@ -1,47 +1,39 @@
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
-<!-- ДАЛБАЕБ ОБНОВИ ФУТЕР! -->
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Заказать сайт под ключ недорого — Веб-студия Disite</title>
-    <meta name="description" content="Студия Disite (проект UDay): качественное и быстрое создание сайтов под ключ для вашего бизнеса. Разработка от идеи до готового кода по доступным ценам. Узнайте стоимость!">
+    <link rel="stylesheet" href="css/navi.css">
+    <link rel="stylesheet" href="css/interactiveMenu.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/calculator.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/floatCard.css">
 
+
+    <title>Disite — создание сайтов под ключ | Веб-студия Disite</title>
+
+    <meta name="description" content="Веб-студия Disite (проект UDay): создание сайтов под ключ для бизнеса. Разработка от идеи до готового кода, быстро, качественно и по доступным ценам. Рассчитайте стоимость!">
+
+    <!-- Канонический URL — чтобы поисковик брал именно этот адрес -->
+    <link rel="canonical" href="https://disite-studio.pro/">
+
+    <!-- Open Graph для соцсетей и мессенджеров -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://disite-studio.pro/">
-    <meta property="og:title" content="Веб-студия Disite | От идеи — до кода, от Disite — до результата">
+    <meta property="og:title" content="Disite — создание сайтов под ключ | Веб-студия Disite">
     <meta property="og:description" content="Разработка сайтов под ключ для вашего бизнеса. Быстро, качественно и по доступным ценам. Создайте сайт, который приносит прибыль!">
     <meta property="og:image" content="https://disite-studio.pro/mamka/preview.png">
+    <meta property="og:site_name" content="Disite">
 
+    <!-- Twitter Card (поисковики и соцсети любят) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Disite — создание сайтов под ключ | Веб-студия Disite">
+    <meta name="twitter:description" content="Разработка сайтов под ключ для вашего бизнеса. Быстро, качественно и по доступным ценам.">
+    <meta name="twitter:image" content="https://disite-studio.pro/mamka/preview.png">
 
-    <link rel="stylesheet" href="home.css"> <!-- Домашний стиль -->
-    <link rel="stylesheet" href="css/ModalRequizits.css"> <!-- Модалка реквизитов -->
-    <link rel="stylesheet" href="css/contactReport.css"> <!-- Модальное окно с заявкой -->
-    <link rel="stylesheet" href="css/tabliciaHome.css"><!-- Стиль таблиц цен -->
-    <link rel="stylesheet" href="css/homeAnimate.css"><!-- Анимации страницы -->
-    <link rel="stylesheet" href="css/helper.css"><!-- Стиль мастера настроек -->
-    <link rel="stylesheet" href="mandal.css"><!-- Окно ошибочной ссылки -->
-    <link rel="stylesheet" href="css/helpModal.css"><!-- Контактное окно помощи -->
-    <link rel="stylesheet" href="css/footer.css"><!-- Футер -->
-    <link rel="stylesheet" href="css/modalTarifee.css"><!-- Сас окно для подробностей о платных под. услугах -->
-    <link rel="stylesheet" href="css/defoult-header.css"><!-- Дуфолтный хедер -->
-    <link rel="stylesheet" href="css/modalSetupWizard.css"><!-- Стиль окна мастера настроек -->
-    <link rel="stylesheet" href="css/preLoader.css"><!-- Прелодер -->
-    <link rel="stylesheet" href="css/floatButton.css"><!-- Плавающие кнопки вверх и чат -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Роботы: разрешаем индексацию -->
+    <meta name="robots" content="index, follow">
 
     <!-- Основные favicon для браузеров -->
     <link rel="icon" type="image/png" sizes="32x32" href="https://disite-studio.pro/favicon-32x32.png">
@@ -62,937 +54,670 @@
 
     <!-- Цвет темы браузера -->
     <meta name="theme-color" content="#ffffff">
-    
+
+
+
 
 </head>
 <body>
-    <div id="preloader">
-        <div class="spinner"></div>
+    <canvas id="snowCanvas"></canvas>
+
+    <div class="banContent">
+        <div class="flexkeks">
+            <div class="leftContent">
+                <p class="content1">Digital studio  -  Дизайн  и  разработка</p>
+                <h2 class="content2">Сайты, которые</h2>
+                <h2 class="content3" id="rotator"></h2>
+                <p class="content4">Переносим ваш бизнес в интернет: с современным дизайном и технологиями, которые работают на вас.</p>
+                <div class="btns">
+                    <a href="" class="button1Content">Запустить сайт</a>
+                    <a href="#woks" class="button2Content">Смотреть проекты</a>
+                </div>
+            </div>
+            <div class="rightContent">
+                 <div class="contentCard">
+                    <div class="floatCard floatCard-1">
+                        <img src="mamka/myProject/card1.webp" alt="Фото 1">
+                    </div>
+
+                    <div class="floatCard floatCard-2">
+                        <img src="mamka/myProject/card2.webp" alt="Фото 2">
+                    </div>
+
+                    <div class="floatCard floatCard-3">
+                        <img src="mamka/myProject/card3.webp" alt="Фото 3">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="primuch">
+            <div class="prim">
+                <img src="mamka/icons/pencil.webp" alt="">
+                <p>Дизайн под задачу</p>
+            </div>
+            <div class="prim">
+                <img src="mamka/icons/code.webp" alt="">
+                <p>Чистый код</p>
+            </div>
+            <div class="prim">
+                <img src="mamka/icons/safety.webp" alt="">
+                <p>Поддержка после запуска</p>
+            </div>
+        </div>
     </div>
-    <!-- 1. ФАНТОМ (Идет первым в потоке, резервирует физическое место) -->
-    <div class="shapka shapka-phantom" aria-hidden="true">
-        <div class="burger">
-            <span></span><span></span><span></span>
+
+
+
+    <div class="usProject" id="woks">
+        <h2 class="portfolio" id="portfolio">ПОРТФОЛИО</h2>
+        <div class="allProjectFlex">
+            <h2 class="newsProject" id="svejachok">Свежие проекты</h2>
+            <a href="" class="allProj" id="hide">
+                <p>Все проекты</p>
+                <img src="mamka/blueSelfStrela.webp" alt="">
+            </a>
         </div>
-        <img src="mamka/exampleLogo.webp" alt="" width="10%">
-        <div class="selfs">
-            <a class="filling">Разработка сайтов</a>
-            <a class="filling">Облако UCloud</a>
-            <a class="filling">Помощь</a>
+
+
+        <div class="projectContainer">
+            <div class="twoCardContainer">
+                <div class="projectCard" id="fiftin" onclick="location.href='1.html'">
+                    <img src="mamka/myProject/1.webp" alt="" class="projectCardIMAGA">
+                    <div class="bottomContent">
+                        <div class="projectCardFlexType">
+                            <span class="typefication">Корп. сайт</span>
+                            <span class="typefication">Инфо-портал</span>
+                        </div>
+                        <a href="" class="hideDecorate"><h2 class="projectCardHeading">Общественная организация Приморского края</h2></a>
+                        <p class="projectCardTextus">Сайт общественной организации Приморья: удобная навигация и инструменты для связи с гражданами.</p>
+                    </div>
+                </div>
+                <div class="projectCard" id="fiftin" onclick="location.href='page.html'">
+                    <img src="mamka/myProject/5.webp" alt="" class="projectCardIMAGA">
+                    <div class="bottomContent">
+                        <div class="projectCardFlexType">
+                            <span class="typefication">Корп-сайт</span>
+                            <span class="typefication">Турбаза</span>
+                        </div>
+                        <a href="" class="hideDecorate"><h2 class="projectCardHeading">Турбаза «Эко шале» в Адыгее</h2></a>
+                        <p class="projectCardTextus">Сайт турбазы «Эко шале» в горах Адыгеи: индивидуальный дизайн в стиле базы, продуманная структура и удобное бронирование номеров.</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="threeCardContainer">
+                <div class="projectCard" id="three" onclick="location.href='page.html'">
+                    <img src="mamka/myProject/3.webp" alt="" class="projectCardIMAGA">
+                    <div class="bottomContent">
+                        <div class="projectCardFlexType">
+                            <span class="typefication">Лендинг</span>
+                            <span class="typefication">Мебель на заказ</span>
+                        </div>
+                        <a href="" class="hideDecorate"><h2 class="projectCardHeading">Производство мебели на заказ в Воронеже</h2></a>
+                        <p class="projectCardTextus">Сайт компании по изготовлению кухонь и шкафов на заказ: качество, индивидуальный подход и удобная связь с клиентами.</p>
+                    </div>
+                </div>
+                <div class="projectCard" id="three" onclick="location.href='page.html'">
+                    <img src="mamka/myProject/4.webp" alt="" class="projectCardIMAGA">
+                    <div class="bottomContent">
+                        <div class="projectCardFlexType">
+                            <span class="typefication">Лендинг</span>
+                            <span class="typefication">Репетитор</span>
+                        </div>
+                        <a href="" class="hideDecorate"><h2 class="projectCardHeading">Онлайн-репетитор по русскому языку</h2></a>
+                        <p class="projectCardTextus">Сайт онлайн-репетитора по русскому языку: услуги, формат занятий и привлечение новых учеников.</p>
+                    </div>
+                </div>
+                <div class="projectCard" id="three" onclick="location.href='page.html'">
+                    <img src="mamka/myProject/2.webp" alt="" class="projectCardIMAGA">
+                    <div class="bottomContent">
+                        <div class="projectCardFlexType">
+                            <span class="typefication">Лендинг</span>
+                            <span class="typefication">Автосервис</span>
+                        </div>
+                        <a href="" class="hideDecorate"><h2 class="projectCardHeading">Автосервис Завали Тюнинг в Домодедово</h2></a>
+                        <p class="projectCardTextus">Лендинг для автосервиса «Завали Тюнинг»: акцент на тюнинге, понятная подача услуг и простой способ обратиться в сервис.</p>
+                    </div>
+                </div>
+            </div>
         </div>
+
+
+
+        <h2 class="portfolio" id="process">ПРОЦЕСС</h2>
+        <div class="haFlex">
+            <h2 class="ha2_1" id="postotit1">Простой и понятный процесс - </h2>
+            <h2 class="ha2_2" id="postotit2">от идеи до результата</h2>
+        </div>
+        <p class="opiska">Мы ценим ваше время, поэтому сделали процесс разработки сайта максимально прозрачным и удобным. Вы всегда будете в курсе этапов и сможете вносить правки на любом из них.</p>
+
+
         <div>
-            <div><div class="vib">Обсудить проект</div></div>
-        </div>
-    </div>
+            <div class="wrap">
+                <div class="stage" id="stage">
+                <div class="scene chat" aria-label="Разговор">
+                <div class="msg me" style="--d:.3">Нужен сайт для моей студии</div>
+                <div class="msg us" style="--d:1.3">Расскажите, кто ваши клиенты и что должен делать сайт?</div>
+                <div class="msg me" style="--d:2.5">Хочу заявки с сайта. Цвета - бирюзовый и тёмный<div class="sw"><s style="background:#2de2d0"></s><s style="background:#0a1517"></s></div></div>
+                <div class="msg us" style="--d:3.8">Задача ясна. Начинаем разработку</div>
+                </div>
 
-    <!-- 2. НАСТОЯЩАЯ ФИКСИРОВАННАЯ ШАПКА (Летает сверху) -->
-    <div class="shapka shapka-fixed">
-        <div class="burger" id="burger">
-            <span></span><span></span><span></span>
+                <div class="scene dz" aria-label="Дизайн">
+                <div class="wf">
+                <div class="h" style="--d:.2"></div><div class="hero" style="--d:.6"></div>
+                <div class="r"><em style="--d:1"></em><em style="--d:1.2"></em><em style="--d:1.4"></em></div>
+                <div class="f" style="--d:1.6"></div>
+                </div>
+                <div class="pal"><u style="--d:3;background:#19E2EA"></u><u style="--d:3.2;background:#0a1517;border:1px solid #fff4"></u><u style="--d:3.4;background:#16383a"></u><u style="--d:3.6;background:#e6f4f2"></u></div>
+                </div>
+
+                <div class="scene cd" aria-label="Код">
+                <div class="win">
+                <p style="color: white; --d:0"><span class="c">&lt;!-- Главный экран --&gt;</span></p>
+                <p style="color: #eabd19;--d:1"><span class="k">&lt;div</span> class=<span class="s">"naviBar"</span><span class="k">&gt;</span></p>
+                <p style="color: white;--d:2">  <span class="k">&lt;h1&gt;</span>Студия, которую видно<span class="k">&lt;/h1&gt;</span></p>
+                <p style="color: #eabd19;--d:2">  <span class="k">&lt;a</span> href=<span class="s">"#request"</span><span class="k">&gt;</span>Оставить заявку<span class="k">&lt;/a&gt;</span></p>
+                <p style="--i:4"><span class="k">&lt;/div&gt;</span></p>
+                <p style="color: #eabd19;">.naviBar { background: <span class="s">#0a1517</span>; color: <span class="s">#2de2d0</span>; }</p>
+                <p style="color: pink;">.cuba { animation: spin <span class="s">7s</span> linear infinite; }<span class="cur"></span></p>
+                </div>
+                </div>
+
+                <div class="scene rs" aria-label="Результат">
+                <div class="br">
+                <div class="top"><s></s><s></s><s></s></div>
+                <div class="pg">
+                <div><h3 style="color: white;">Студия, которую видно</h3><p style="color: white;">Сайт, который приводит клиентов.</p><span class="bt">Оставить заявку</span></div>
+                <div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="chk"><span style="--d:1.2">Удобно на всех экранах</span><span style="--d:2">Быстрая загрузка</span><span style="--d:2.4">3D-элементы</span></div>
+                </div>
+                </div>
+
+                <div class="scene ln" aria-label="Запуск">
+                <div class="url"><b style="color:#19E2EA">&#9679;</b><span style="color: white;">https://disite-studio.pro</span></div>
+                <div class="pb"><i></i></div>
+                <div class="ck">
+                <div style="color: white; --d:2"><b>&#10003;</b>Домен подключён</div>
+                <div style="color: white; --d:3"><b>&#10003;</b>Защищённое соединение включено</div>
+                <div style="color: white; --d:4"><b>&#10003;</b>Сайт опубликован</div>
+                </div>
+                <div class="live"><s></s>Сайт работает</div>
+                </div>
+                <div class="tag" id="tag"></div>
+                </div>
+
+                <div class="cards" id="cards">
+                    <button class="btnsas"><span class="n">Шаг 1</span><b>Разговор</b><span>Обсуждаем задачи, клиентов и цвета</span><div class="bar"><i></i></div></button>
+                    <button class="btnsas"><span class="n">Шаг 2</span><b>Дизайн</b><span>Рисуем структуру и стиль страниц</span><div class="bar"><i></i></div></button>
+                    <button class="btnsas"><span class="n">Шаг 3</span><b>Код</b><span>Превращаем макет в живой сайт</span><div class="bar"><i></i></div></button>
+                    <button class="btnsas"><span class="n">Шаг 4</span><b>Результат</b><span>Проверяем на телефоне и компьютере</span><div class="bar"><i></i></div></button>
+                    <button class="btnsas"><span class="n">Шаг 5</span><b>Запуск</b><span>Подключаем домен и публикуем</span><div class="bar"><i></i></div></button>
+                </div>
+
+            </div>
         </div>
-        <img src="mamka/exampleLogo.webp" alt="логотип disite" width="10%">
-        <div class="selfs">
-            <a href="index.html" class="filling">Разработка сайтов</a>
-            <a href="UCloudHost.html" class="filling">Облако UCloud</a>
-            <a onclick="openContactSphere(); return false;" class="filling">Помощь</a>
+
+
+    </div> <!--MR padding border-->
+
+
+    <div class="uslug" id="uslug">
+        <h2 class="portfolio" id="port">УСЛУГИ</h2>
+        <div class="weeFlex">
+            <h2 id="oneTXT" style="color: white;">Digital-решения для</h2>
+            <h2 id="twoTXT" style="color: #2799A5;">вашего бизнеса</h2>
         </div>
-        <div>
-            <a onclick="openContactSphere(); return false;"> <!--openContactSphere(); return false;"-->
-                <div class="vib">Обсудить проект</div>
+
+        <div class="digitalResh">
+            <h2 id="onlyPhone" style="color: white;">Digital-решения для</h2>
+            <h2 id="onlyPhone" style="color: #2799A5;">вашего бизнеса</h2>
+        </div>
+
+
+        <div class="cardanFlexers">
+            <a href="" class="cardanCardSelfs">
+                <div class="cardan">
+                    <div class="cardanContainerImg"><img src="mamka/uslug/landing.webp" alt="" class="cardanImaga"></div>
+                    <div class="cardanTxtContent">
+                        <div href="" class="cardanSelfer">
+                            <div class="cardanHoverageSelfer">
+                                <h2 class="cardanGlav">Лендинг</h2>
+                                <p class="cardanColorPlay"></p>
+                                <!-- <p class="cardanColorPlay"></p> -->
+                            </div>
+                        </div>
+                        <p class="cardanDescry">Одностраничный сайт для быстрых продаж «здесь и сейчас» без лишней информации. Только фокус на покупку или заявку.</p>
+                        <div class="cardanPricerAndSrok">
+                            <div>
+                                <div class="cardanSkidochka">
+                                    <h2 class="cardanPrice" id="oldPrice"> от 10 000₽</h2>
+                                    <p class="skidka">-20%</p>
+                                </div>
+                                <h2 class="cardanPriceNEW"> от 8 000₽</h2>
+                            </div>
+                            <p class="cardanSrok">от 5 дней</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="" class="cardanCardSelfs">
+                <div class="cardan">
+                    <div class="cardanContainerImg"><img src="mamka/uslug/corporate.webp" alt="" class="cardanImaga"></div>
+                    <div class="cardanTxtContent">
+                        <div href="" class="cardanSelfer">
+                            <div class="cardanHoverageSelfer">
+                                <h2 class="cardanGlav">Корпоративный сайт</h2>
+                                <p class="cardanColorPlay"></p>
+                            </div>
+                        </div>
+                        <p class="cardanDescry">Большой портал с разветвленной структурой, блогом и сложными интеграциями для автоматизации крупного бизнеса.</p>
+                        <div class="cardanPricerAndSrok">
+                            <h2 class="cardanPrice"> от 24 000₽</h2>
+                            <p class="cardanSrok">от 7 дней</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="" class="cardanCardSelfs">
+                <div class="cardan">
+                    <div class="cardanContainerImg"><img src="mamka/uslug/inetShopping.webp" alt="" class="cardanImaga"></div>
+                    <div class="cardanTxtContent">
+                        <div href="" class="cardanSelfer">
+                            <div class="cardanHoverageSelfer">
+                                <h2 class="cardanGlav">Интернет-магазин</h2>
+                                <p class="cardanColorPlay"></p>
+                            </div>
+                        </div>
+                        <p class="cardanDescry">Создаём  интернет-магазины с удобным каталогом, простой покупкой и онлайн-оплатой, чтобы вашим клиентам было легко выбирать и заказывать товары.</p>
+                        <div class="cardanPricerAndSrok">
+                            <h2 class="cardanPrice"> от 59 000₽</h2>
+                            <p class="cardanSrok">от 10 дней</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="" class="cardanCardSelfs">
+                <div class="cardan">
+                    <div class="cardanContainerImg"><img src="mamka/uslug/chatBot.webp" alt="" class="cardanImaga"></div>
+                    <div class="cardanTxtContent">
+                        <div href="" class="cardanSelfer">
+                            <div class="cardanHoverageSelfer">
+                                <h2 class="cardanGlav">Чат-бот в Telegram</h2>
+                                <p class="cardanColorPlay"></p>
+                            </div>
+                        </div>
+                        <p class="cardanDescry">Telegram-бот — это автоматизированный помощник для общения с клиентами, приёма заявок, продаж и выполнения задач 24/7.</p>
+                        <div class="cardanPricerAndSrok">
+                            <h2 class="cardanPrice"> от 6 000₽</h2>
+                            <p class="cardanSrok">от 3 дней</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="" class="cardanCardSelfs">
+                <div class="cardan">
+                    <div class="cardanContainerImg"><img src="mamka/uslug/seo.webp" alt="" class="cardanImaga"></div>
+                    <div class="cardanTxtContent">
+                        <div href="" class="cardanSelfer">
+                            <div class="cardanHoverageSelfer">
+                                <h2 class="cardanGlav">SEO - продвижение</h2>
+                                <p class="cardanColorPlay"></p>
+                            </div>
+                        </div>
+                        <p class="cardanDescry">Seo-продвижение помогает вашему сайту стать заметнее в поиске Яндекса и Google , а также привлекать целевых посетителей и превращать их в клиентов.</p>
+                        <div class="cardanPricerAndSrok">
+                            <h2 class="cardanPrice"> от 9 000₽</h2>
+                            <p class="cardanSrok">от 2 месяцев</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="" class="cardanCardSelfs">
+                <div class="cardan">
+                    <div class="cardanContainerImg"><img src="mamka/uslug/3DSite.webp" alt="" class="cardanImaga"></div>
+                    <div class="cardanTxtContent">
+                        <div href="" class="cardanSelfer">
+                            <div class="cardanHoverageSelfer">
+                                <h2 class="cardanGlav">Сайт c  3D -графикой</h2>
+                                <p class="cardanColorPlay"></p>
+                            </div>
+                        </div>
+                        <p class="cardanDescry">Современные сайты с 3D-объектами, интерактивными элементами и плавными анимациями, которые привлекают внимание и выделяют ваш бизнес.</p>
+                        <div class="cardanPricerAndSrok">
+                            <div>
+                                <div class="cardanSkidochka">
+                                    <h2 class="cardanPrice" id="oldPrice"> от 29 000₽</h2>
+                                    <p class="skidka">-20%</p>
+                                </div>
+                                <h2 class="cardanPriceNEW"> от 23 200₽</h2>
+                            </div>
+                            <p class="cardanSrok">от 10 дней</p>
+                        </div>
+                    </div>
+                </div>
             </a>
         </div>
-    </div>
-
-    <!-- Мобильное меню -->
-    <div class="mobile-menu" id="mobileMenu">
-        <img src="mamka/exampleLogo.webp" alt="логотип disite">
-            <a href="index.html" class="filling" id="babaGapa"><img src="mamka/icons/site.webp" alt="" width="10%"><p>Разработка сайтов</p></a>
-            <a href="UCloudHost.html" class="filling"><img src="mamka/icons/UCloud.webp" alt="" width="10%"><p>Облако UCloud</p></a>
-            <!-- <a onclick="openWizard(); return false;" class="filling">Мастер настроек</a> -->
-            <a onclick="openContactSphere(); return false;" class="filling"><img src="mamka/icons/how.webp" alt="" width="10%"><p>Помощь</p></a>
-    </div>
-
-    <div class="overlay" id="overlay"></div>
-
-    
 
 
-
-
-
-
-
-
-    <div class="bannerPrices">
-        <div class="blockSites">
-            <div class="Blockcontent">
-                <h1 id="matildochka" style="font-size: 30px; height: 80px;">
-                    Создаем сайты, которые <br><span class="typing-text">приносят прибыль бизнесу</span><span class="typing-cursor">|</span>
-                </h1>
-                <br>
-                <br>
-                <br>
-                <p style="font-size: 20px; color: #3b3b3b;">Переносим ваш бизнес в интернет: с современным дизайном и технологиями, которые работают на вас.</p>
-                <br>
-                <div class="preimuch">
-                    <span>Готовый сайт через 10 дней</span>
-                    <span>Всегда на связи</span>
-                    <span>Идеально на любых экранах</span>
-                    <span>Чистый код для поисковиков</span>
-                </div>
-
-                <br>
-                
-                <div>
-                    <a href="#pricee" class="buttonPrice1">Запустить сайт</a>
-                    <a href="#worder" class="buttonPrice2">Наши проекты</a>
-                </div>
-            </div>
-            <img src="mamka/aska.webp" alt="Постер disite" class="hero-image">
-
-        </div>
-    </div>
-    <br>
-    <br>
-    <div style="margin: 25px;" id="worder">
-        <h2 align="center">Сайты которые мы делали</h2>
-        <p align="center">Нам доверились уже 50+ предпринимателей, запустив свои сайты вместе с Disite.</p>
-    </div>
-
-    <div class="carousel">
-        <div class="carousel-track">
-            <div class="carousel-item">
-                <a href="https://zavalituning.ru/">
-                    <img src="mamka/p5.webp" alt="Сайт Автосервис">
-                    <p>Автосервис</p>
-                </a>
-            </div>
-            
-            
-            <div class="carousel-item">
-                <img src="mamka/p7.webp" alt="Сайт Салон красоты">
-                <p>Салон красоты</p>
-            </div>
-            
-            <div class="carousel-item">
-                <a href="https://rus-yazik.online">
-                    <img src="mamka/p8.webp" alt="Репетитор русский язык">
-                    <p>Репетитор русский язык</p>
-                </a>
-            </div>
-            
-            <div class="carousel-item">
-                <a href="https://mebel-uyut-vrn.online/">
-                    <img src="mamka/p9.webp" alt="Мебель на заказ">
-                    <p>Мебель на заказ</p>
-                </a>
-            </div>
-
-            <div class="carousel-item">
-                <img src="mamka/p4.webp" alt="Сайт Магазин обуви">
-                <p>Магазин обуви</p>
-            </div>
-            
-            <div class="carousel-item">
-                <img src="mamka/p6.webp" alt="Школьный сайт">
-                <p>Школьный сайт</p>
-            </div>
-
-
-        </div>
-    </div>
-
-    <br>
-    <br>
-    <br>
-    <h2 align="center">Что входит в стоимость</h2>
-    <div class="magaga">
-
-        <div class="wrapper">
-            <div class="stolb1">
-                <div class="cardRandom" style="margin-bottom: 30px;">
-                    <h2>Поддержка сайта</h2>
-                    <div class="parrentRandom">
-                        <p>Не бросаем проекты: если понадобится обновить текст, добавить новые товары, заменить картинки или отредактировать страницу — сделаем всё быстро и без лишней бюрократии.</p>
-                        <img src="mamka/supports.webp" alt="поддержка на сайте">
-                    </div>
-                </div>
-                
-                <div class="cardRandom" style="background-color: #F2F4F7;">
-                    <h2>Полезные советы</h2>
-                    <div class="parrentRandom">
-                        <p><a href="https://t.me/saita_razrabotkaa" style="text-decoration: underline;">В нашем канале</a> публикуем простые гайды, честные инструкции и полезные фишки. Рассказываем, как устроен веб-дизайн, как работает код и как самостоятельно улучшать свой сайт без программистов.</p>
-                        <img src="mamka\tgChannel.webp" alt="полезные советы при заказе сайта">
-                    </div>
-                </div>
-            </div>
-
-            <div class="stolb2">
-                <div class="cardRandom" id="upupRandom">
-                    <h2>Логотип в подарок</h2>
-                    <div class="parrentRandom">
-                        <p>Если у вас еще нет фирменного стиля, бесплатно набросаем два сочных варианта логотипа под ваш новый сайт. Поможем выделиться с самого старта.</p>
-                        <img src="mamka/logoFree.webp" alt="создадим бесплатный логотип если у вас его нет">
-                    </div>
-                </div>
-
-                <div class="cardRandom" style="background-color: #F2F4F7;">
-                    <h2>Поможем настроить аналитику и поиск</h2>
-                    <div class="parrentRandom">
-                        <p>Подключим Яндекс Вебмастер и Google Search Console, чтобы ваш сайт правильно индексировался и быстрее появлялся в поиске. Вы сможете в реальном времени следить за просмотрами, кликами и ключевыми словами.</p>
-                        <img src="mamka/indexing.webp" alt="подключим индексацию от гугл и яндекса">
-                    </div>
-                </div>
-
+        <div class="zvonok">
+            <h2 class="gotovObsudd">ГОТОВЫ ОБСУДИТЬ ПРОЕКТ?</h2>
+            <p class="rasskajite">Расскажите о своей идее — мы поможем воплотить её в современный и эффективный сайт.</p>
+            <div class="btns">
+                <a href="" class="btnSujProject">Обсудить проект</a>
+                <a href="tel:+7(988)-189-28-38" class="btnZvonok">Позвонить</a>
             </div>
         </div>
     </div>
 
-    <br>
-    <br>
 
-    <div style="margin: 25px;" id="worder">
-        <h2 align="center">Этапы разработки</h2>
-        <p align="center">Показываем весь путь: от вашего «хочу сайт» до запуска готового проекта в сеть и первых клиентов.</p>
-    </div>
+    <div class="contentCalculator">
+        <div class="textCalc">
+            <h2 id="calculatorar">КАЛЬКУЛЯТОР</h2>
+            <p class="prStoim" id="piimernoPrice">Узнайте примерную стоимость сайта</p>
+            <hr class="her">
+            <p class="opiskaka">Рассчитайте стоимость разработки сайта за пару кликов. Выберите нужные параметры и получите предварительную оценку проекта.</p>
+            <p class="basePricec">В базовую цену уже входит:</p>
+            <div class="danCar">
+                <div class="dancarCarCar">Базовый дизайн</div>
+                <div class="dancarCarCar">Мобильная версия</div>
+                <div class="dancarCarCar">базовая seo-оптимизация</div>
+                <div class="dancarCarCar">Полный запуск</div>
+            </div>
+        </div>
 
+        <div class="interactiveCalc">
+            <div class="calculator" >
+                <div class="steps-viewport">
+                    <div class="steps-track" id="stepsTrack">
 
-    <div class="magaga">
-        <div class="accordion">
-            <div class="accordion-item">
-                <input type="checkbox" id="acc1">
-                <label class="accordion-label" for="acc1">
-                    <div class="accordion-icon">
-                        <img src="mamka/tablica/1.webp" alt="Иконка" />
+                        <div class="step visible" data-step="1">
+                            <div class="centrir">
+                                <span class="step-num">1</span>
+                                <h2> Какой сайт вам нужен?</h2>
+                            </div>
+                            <div class="grid" id="base-types"></div>
+                        </div>
+
+                        <div class="step" id="steps2" data-step="2">
+                            <div class="centrir">
+                                <span class="step-num">2</span>
+                                <h2>Дополнительные возможности</h2>
+                            </div>
+                            <div class="sasi">
+                                <div class="grid" id="extras"></div>
+                            </div>
+                        </div>
+
                     </div>
-                    <div class="accordion-text">Обсуждаем идею</div>
-                    <div class="accordion-arrow"></div>
-                </label>
-                <div class="accordion-content">
-                    <p>Вы пишите нам в мессенджер, и мы без душных брифов разбираем вашу задачу. Договариваемся на берегу о финальной цене, сроках и фиксируем, как должен выглядеть и работать сайт.</p>
+                </div>
+
+                <div class="navigationButtons">
+                    <button id="btnBack" class="btn btn-back" disabled>←</button>
+                    <button id="btnNext" class="btn btn-next" disabled>Далее</button>
+                </div>
+
+                <!-- Нижняя панель -->
+                <div class="bottom-bar">
+                    <div class="total-info">
+                        <span style="font-size: 12px;">Ориентировочная стоимость:</span>
+                        <div class="priceBrother">
+                            <div class="price">≈</div>
+                            <span id="cena">0</span>
+                            <div class="price">₽</div>
+                        </div>
+                        <span style="font-size: 12px;">Финальная цена после обсуждения</span>
+                    </div>
+                    <div class="buttons">
+                        <button id="btnTelegram" class="btn btn-telegram">Написать</button>
+                        <button id="btnCall" class="btn btn-call">Позвонить</button>
+                    </div>
                 </div>
             </div>
-            <hr>
-
-            <div class="accordion-item">
-                <input type="checkbox" id="acc2">
-                <label class="accordion-label" for="acc2">
-                    <div class="accordion-icon">
-                        <img src="mamka/tablica/2.webp" alt="Иконка" />
+        </div>
+        </div>
+    <div class="podval" id="aboutus">
+        <div class="aboutStudios">
+            <h2 class="abatash" id="ostudios">О СТУДИИ</h2>
+            <div class="aboutus">
+                <div class="textContentAbout">
+                    <div class="weeFlex">
+                        <h2 id="onTXT">Мы -</h2>
+                        <h2 id="twTXT">Disite Studio</h2>
                     </div>
-                    <div class="accordion-text">Собираем контент</div>
-                    <div class="accordion-arrow"></div>
-                </label>
-                <div class="accordion-content">
-                    <p>Вам не придется мучиться с ТЗ. Мы сами вытащим из вас всю пользу: спросим про фишки вашего бизнеса, поможем собрать сочные фото, тексты и определимся с нужными кнопками.</p>
+                    <p class="aboutPtext">Небольшая студия, которая создаёт современные сайты, разрабатывает Telegram-ботов и внедряем цифровые решения. Объединяем дизайн, технологии и индивидуальный подход, чтобы воплощать идеи в работающие продукты.</p>
+
+
+                    <div class="threeCardAbout">
+                        <div class="leftCardAbout">
+                            <div class="cardAboutWeeFlex">
+                                <img src="mamka/notPay.webp" alt="">
+                                <div>
+                                    <h2>Без предоплаты</h2>
+                                    <p>Оплата после согласования и выполнения работ.</p>
+                                </div>
+                            </div>
+
+                            <div class="cardAboutWeeFlex">
+                                <img src="mamka/cleanCodee.webp" alt="">
+                                <div>
+                                    <h2>Чистый код</h2>
+                                    <p>Разрабатываем сайты без шаблонных конструкторов.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="rightCardAbout">
+                            <div class="cardAboutWeeNoFLEXER">
+                                <img src="mamka/individual.webp" alt="">
+                                <h2>Индивидуальный подход</h2>
+                                <p>Решения под задачи и цели вашего бизнеса.</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div id="onlyPhone">
+                        <div class="cardAboutWeeFlexPhone">
+                            <img src="mamka/notPay.webp" alt="">
+                            <div>
+                                <h2>Без предоплаты</h2>
+                                <p>Оплата после согласования и выполнения работ.</p>
+                            </div>
+                        </div>
+
+                        <div class="cardAboutWeeFlexPhone">
+                            <img src="mamka/cleanCodee.webp" alt="">
+                            <div>
+                                <h2>Чистый код</h2>
+                                <p>Разрабатываем сайты без шаблонных конструкторов.</p>
+                            </div>
+                        </div>
+                        <div class="cardAboutWeeFlexPhone">
+                            <img src="mamka/individual.webp" alt="">
+                            <div>
+                                <h2>Индивидуальный подход</h2>
+                                <p>Решения под задачи и цели вашего бизнеса.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="" class="selfAbout">
+                        <p>Подробнее о студии</p>
+                        <img src="mamka/selfsStrela.webp" alt="">
+                    </a>
+
+                </div>
+                <div class="imageContentAbout" id="hide">
+                    <img src="mamka/abotMee.webp" alt="">
                 </div>
             </div>
-            <hr>
 
-            <div class="accordion-item">
-                <input type="checkbox" id="acc3">
-                <label class="accordion-label" for="acc3">
-                    <div class="accordion-icon">
-                        <img src="mamka/tablica/3.webp" alt="Иконка" />
+
+            <h2 class="faQ" id="fuckyou">Частые вопросы</h2>
+            <div class="vopr">
+                <div class="voprContent">
+                    <div class="cardVopr">
+                        <h2 class="glavVoprCard">Что нужно будет оплачивать в будущем?</h2>
+                        <p class="txtVoprCard">Сайт не может существовать сам по себе. Даже если при запуске вы получили домен или
+                            хостинг в подарок, через время их нужно будет продлевать:
+                        </p>
+                        <div class="spiska">
+                            <div class="sphereLI"></div>
+                            <p>Домен (имя сайта): Аренда адреса в сети (например, vash-biznes.ru). Стоит от 200 рублей в год.</p>
+                        </div>
+                        <div class="spiska">
+                            <div class="sphereLI"></div>
+                            <p>Хостинг (сервер): Место, где хранятся файлы и код сайта, чтобы он работал 24/7. Стоит примерно 300 рублей в месяц.</p>
+                        </div>
                     </div>
-                    <div class="accordion-text">Утверждаем дизайн</div>
-                    <div class="accordion-arrow"></div>
-                </label>
-                <div class="accordion-content">
-                    <p>За 1–2 дня собираем визуальный макет. Вы сразу увидите, как будет выглядеть будущий сайт. Если всё пушка — двигаемся дальше. Если захочется что-то поменять — докручиваем до идеала.</p>
+                    <div class="cardVopr">
+                        <h2 class="glavVoprCard">Можно ли доработать сайт после запуска?</h2>
+                        <p class="txtVoprCard">Да! Мы можем добавить новые функции, обновить дизайн, подключить дополнительные сервисы и обеспечить техническую поддержку.</p>
+                    </div>
                 </div>
-            </div>
-            <hr>
-
-            <div class="accordion-item">
-                <input type="checkbox" id="acc4">
-                <label class="accordion-label" for="acc4">
-                    <div class="accordion-icon">
-                        <img src="mamka/tablica/4.webp" alt="Иконка" />
+                <div class="voprContent">
+                    <div class="cardVopr">
+                        <h2 class="glavVoprCard">Будет ли сайт адаптирован под мобильные телефоны?</h2>
+                        <p class="txtVoprCard">Конечно. Мы ювелирно настраиваем верстку под любые устройства: смартфоны, планшеты, ноутбуки и огромные мониторы. Сайт будет открываться мгновенно, а интерфейс останется удобным на любом экране.
+                        </p>
                     </div>
-                    <div class="accordion-text">Собираем готовый сайт</div>
-                    <div class="accordion-arrow"></div>
-                </label>
-                <div class="accordion-content">
-                    <p>Переносим макет в чистый код. Оживляем кнопки, настраиваем ссылки и ювелирно дорабатываем верстку под экраны смартфонов. Вы сможете следить за магией в реальном времени по секретной тестовой ссылке.</p>
-                </div>
-            </div>
-            <hr>
-
-            <div class="accordion-item">
-                <input type="checkbox" id="acc5">
-                <label class="accordion-label" for="acc5">
-                    <div class="accordion-icon">
-                        <img src="mamka/tablica/5.webp" alt="Иконка" />
+                    <div class="cardVopr">
+                        <h2 class="glavVoprCard">Нужна ли предоплата?</h2>
+                        <p class="txtVoprCard">Мы работаем без предоплаты — вам не нужно вносить деньги до начала работы. Сначала мы обсуждаем проект, согласовываем стоимость, сроки и все детали. Вы оплачиваете разработку после выполнения работ, согласно заранее оговорённым условиям. Всё прозрачно и без неожиданных платежей.</p>
                     </div>
-                    <div class="accordion-text">Оплата и финальный запуск</div>
-                    <div class="accordion-arrow"></div>
-                </label>
-                <div class="accordion-content">
-                    <p>Никаких скрытых платежей и предоплаты на честное слово. Условия запуска зависят от того, где будет жить ваш сайт:</p>
-                    <ul style="margin-top: 10px; padding-left: 20px;">
-                        <li><b>На нашем сервере:</b> Запускаем проект сразу по готовности. На оплату у вас есть 15 дней. Если платеж не поступает в этот срок, мы временно отключаем сайт и забираем домен.</li>
-                        <li><b>На вашем сервере:</b> Бережно переносим все файлы, настраиваем базу и запускаем сайт строго после полной оплаты.</li>
-                    </ul>
-                    <p style="margin-top: 10px; font-style: italic; color: #666;">Как только проект оплачен — вы становитесь его полноправным владельцем и получаете на руки абсолютно все доступы и ключи.</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <br>
-    <br>
-    
-    <div style="border: 1px solid #dfdfdf ; border-radius: 20px; padding-top: 20px; " id="pricee">
-        <div style="margin: 70px 25px 0 25px; padding: 10px;">
-            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
-                <div class="cardPriceSite" style="background-color: #EBF3FF;">
-                    <div style="padding: 20px;">
-                        <h2>Лендинг</h2>
-                        <br>
-                        <h2>от 10.000₽</h2>
-                        <br>
-                        <a onclick="openContactSphere(); return false;" class="classSaas" id="blue">Заказать</a>
-                        <a href="landingPage.html" style="color: black;" class="assasal">Подробнее</a>
+
+    <div class="footerLojka">
+        <footer>
+            <div class="footer">
+                <div class="selfsCOOCK">
+                    <div class="blockCOOK">
+                        <h2>Решения</h2>
+                        <a href="">Хостинговое ПО</a>
+                        <a href="">UCloud</a>
+                        <a id="NF">API сервисы</a>
+                        <a href="">ABartaj</a>
+                        <a id="NF">UCloud DosMachine</a>
+                    </div>
+
+                    <div class="blockCOOK">
+                        <h2>Создание сайтов</h2>
+                        <a href="vizitka.html">Сайт-визитка</a>
+                        <a href="landingPage.html">Лендинг Пейдж</a>
+                        <a href="corporate.html">Корпоративный сайт</a>
+                        <a id="NF">Интернет магазин</a>
+                        <a id="NF">Сайт под ключ</a>
+                    </div>
+
+                    <div class="blockCOOK">
+                        <h2>SEO</h2>
+                        <a id="NF">Продвижение</a>
+                        <a id="NF">Оптимизация</a>
+                        <a id="NF">Оптимизация под нейросети</a>
+                        <a href=""></a>
+                        <a href=""></a>
+                    </div>
+
+                    <div class="blockCOOK">
+                        <h2>Полезное</h2>
+
+                        <a onclick="openRekvizityModal(); return false;" style="cursor: pointer;">Реквизиты</a>
+                        <a href="">Документы</a>
+                        <a href="">Политика конфиденциальности</a>
+                        <a href="tg://resolve?domain=RUdolphuFeedBack_bot">Сообщить о проблеме</a>
+                        <a href="">Публичная оферта</a>
+                        <a href="">База знаний</a>
+                        <a href="">Способы оплаты</a>
+                        <a href="">Стоимость услуг</a>
+                        <a href="">Сайт UDay</a>
+                    </div>
+
+                    <div class="blockCOOK">
+                        <h2>Студия</h2>
+                        <a href="">О студии</a>
+                        <a id="NF">Портфолио</a>
+                        <a onclick="openContactSphere(); return false;">Контакты</a>
+                        <a href="">Блог</a>
+                        <a id="NF">Отзывы клиентов</a>
+                        <a id="NF">Акции и скидки</a>
+                        <a id="NF">Новости</a>
+                    </div>
+                </div>
+
+
+
+
+
+
+                <div class="sas">
+                    <div class="bp">
+                        <a href="tg://resolve?domain=Manager_Disite" style="text-decoration: underline;">Менеджер</a>
+                        <i style="color: white;">Отвечает быстро</i>
                     </div>
                     <br>
-                    <div class="contentMaker">
-                        <p>Одностраничный сайт для быстрых продаж «здесь и сейчас» без лишней информации. Только фокус на покупку или заявку.</p>
-                        <ul>
-                            <li><b>Цель:</b> Превратить посетителя в покупателя за один экран.</li>
-                            <li><b>Фишка:</b> Чистая психология продаж и горячие предложения</li>
-                            <li style="text-decoration: underline;"><b>Для кого:</b> Реклама, сезонный товар, инфопродукты, мероприятия.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="cardPriceSite" style="background-color: #000000;">
-                    <div style="padding: 20px;">
-                        <h2 style="color: white;">Визитка</h2>
-                        <br>
-                        <!-- <h2 class="salles">От 8.000₽</h2> -->
-                        <h2 style="color: white;">от 7.000₽</h2>
-                        <br>
-                        <a onclick="openContactSphere(); return false;" class="classSaas" id="whitee">Заказать</a>
-                        <a href="vizitka.html" style="color: white;" class="assasal">Подробнее</a>
+                    <div class="bp">
+                        <a href="tg://resolve?domain=RUdolphuFeedBack_bot" style="text-decoration: underline;">Бот отзывов</a>
+                        <i style="color: white;">Оставьте свой отзыв о сервисе</i>
                     </div>
                     <br>
-                    <div class="contentMaker">
-                        <p>Компактный сайт на 3–5 страниц, который официально представляет вас или компанию в сети и спокойно формирует доверие.</p>
-                        <ul>
-                            <li><b>Цель:</b> Показать, кто вы, что умеете и где вас найти.</li>
-                            <li><b>Фишка:</b> Работает на личный бренд и солидную репутацию.</li>
-                            <li style="text-decoration: underline;"><b>Для кого:</b> Специалисты (юристы, врачи, дизайнеры), салоны красоты, автосервисы.</li>
-                        </ul>                 
+                    <div class="telephonia">
+                        <h2>Прием звонков с 15:00 - 22:00</h2>
+                        <a href="tel:+7(988)-189-28-38">+7(988)-189-28-38</a>
                     </div>
-                </div>
-                
-
-                <div class="cardPriceSite" style="background-color: #F2F4F7;">
-                    <div style="padding: 20px;">
-                        <h2>Корпоративный</h2>
-                        <br>
-                        <h2>от 20.000₽</h2>
-                        <br>
-                        <a onclick="openContactSphere(); return false;" class="classSaas" id="blue">Заказать</a>
-                        <a href="corporate.html" style="color: black;" class="assasal">Подробнее</a>
-                    </div>
-                    <br>
-                    <div class="contentMaker">
-                        <p>Большой портал с разветвленной структурой, блогом и сложными интеграциями для автоматизации крупного бизнеса.</p>
-                        <ul>
-                            <li><b>Цель:</b> Продажа B2B (Бизнес для бизнеса) или B2C (Бизнес для потребителя)</li>
-                            <li><b>Фишка:</b> Полноценный инструмент для продвижения в поисковиках (SEO).</li>
-                            <li style="text-decoration: underline;"><b>Для кого:</b> Средний и крупный бизнес, заводы, застройщики, медцентры.</li>
-                        </ul> 
+                    <div class="buttonColumns">
+                        <div style="display: flex; gap:10px;" class="bts">
+                            <a href="https://vk.ru/club239700307" class="blue"><img src="mamka/icons/vkIcon.webp" alt="иконка вк" width="50px"></a>
+                            <a href="https://t.me/zakazati_sait" class="blueW"><img src="mamka/icons/tgIcon.webp" alt="иконка телеграм" width="50px"></a>
+                            <a href="https://dzen.ru/disite_studio?share_to=link" class="black"><img src="mamka/icons/whatsAppIcon.webp" alt="иконка вацап" width="50px"></a>
+                        </div>
+                        <div style="display: flex; gap:10px;" class="bts">
+                            <a href="https://github.com/DmitryUDay" class="black"><img src="mamka/icons/githubIcon.webp" alt="иконка гитхаб" width="50px"></a>
+                            <a href="404.html" class="red"><img src="mamka/icons/youtubeIcon.webp" alt="иконка ютюб" width="50px"></a>
+                            <a href="404.html" class="black"><img src="mamka/icons/tiktokIcon.webp" alt="иконка тикток" width="50px"></a>
+                        </div>
                     </div>
                 </div>
             </div>
-
             <br>
-            <div class="systemPAY">
-                <p>Платите любым удобным способом</p>
-                <div class="imagaPay">
-                    <img src="mamka/social/MCard.webp" alt="">
-                    <img src="mamka/social/Vcard.webp" alt="">
-                    <img src="mamka/social/MiCard.webp" alt="">
-                    <img src="mamka/social/TCard.webp" alt="">
-                    <img src="mamka/social/SBP.webp" alt="">
-                </div>
-            </div>
+            <hr>
             <br>
-
-            <div class="consult-box">
-                <div class="consult-text">
-                    <p>Не уверены что Сайт под ключ вам подойдет? Есть вопросы?</p>
-                    <p>Расскажем всё на консультации</p>
-                </div>
-
-                <a onclick="openContactSphere(); return false;" target="_blank" class="help-button">
-                    <img src="mamka/what.webp" alt="Telegram" width="30px">
-                    <p>Консультация</p>
-                </a>
+            <div class="bottomByDeveloop">
+                <a href="https://dmitryuday.github.io/UDay/">Проект UDay Develoop</a>
+                <p >© 2026 Disite Studio. Все права защищены.</p>
             </div>
 
-            <br>
-
-            <br>
-
-
-            <h2 align="center">Дополнительные услуги</h2>
-            <p align="center">Полный список опций и честные цены на доработку вашего проекта.</p>
-
-            <div class="table-scroll domain-table-scroll">
-                <table class="price-table domain-table" aria-label="Дополнительные услуги">
-                    <thead>
-                        <tr class="no-borders">
-                            <th style="text-align: left; font-size: 30px;">Услуга</th>
-                            <th style="text-align: center; width: 150px;">Цена</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="sas-info-row" 
-                            data-title="Адрес сайта (Домен)" 
-                            data-desc="Домен — это адрес вашего бизнеса в интернете, как номер офиса или дома на карте (например, moy-biznes.ru). Если его не оплатить, клиенты просто не найдут вход и сайт перестанет открываться." 
-                            data-img="mamka/example/1ex.webp" 
-                            data-plans="no,yes,yes">
-                            <td>Продлить адрес сайта на год <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">от 200₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Продвижение сайта" 
-                            data-desc="Если вы хотите, чтобы ваш сайт понравился Google или Yandex и они вас продвигали в ТОП по поиску, то доверьте это дело нам!" 
-                            data-img="mamka/example/2ex.webp" 
-                            data-plans="no,no,no">
-                            <td>Поисковая оптимизация <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">от 20.000₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Аренда места (UCloud)" 
-                            data-desc="Хостинг — это как ежемесячная коммуналка. Это «земля», на которой стоит ваш сайт. Мы используем свои серверы, чтобы ваш «дом» не тормозил и выдерживал наплыв толпы клиентов." 
-                            data-img="mamka/example/3ex.webp" 
-                            data-plans="yes,yes,yes">
-                            <td>UCloud Хостинг (1 месяц) <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">200₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Косметический ремонт" 
-                            data-desc="Если у вас поменялся номер телефона, адрес или цена на услугу — мы всё быстро подправим. Это как освежить вывеску на входе, чтобы информация всегда была актуальной." 
-                            data-img="mamka/example/4ex.webp" 
-                            data-plans="yes,yes,yes">
-                            <td>Мелкие правки (1шт.)<span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">200₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Фирменный значок" 
-                            data-desc="Та самая маленькая иконка на вкладке браузера. С ней ваш сайт выглядит солидно и не теряется среди кучи других открытых вкладок у пользователя." 
-                            data-img="mamka/example/5ex.webp" 
-                            data-plans="no,yes,yes">
-                            <td>Фав иконка <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">100₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Фирменный значок" 
-                            data-desc="Активная кнопка в углу экрана, которая плавно скроллит сайт наверх и открывает меню мгновенной связи (Звонок, Telegram, WhatsApp) при клике. Адаптирована под мобильные устройства." 
-                            data-img="mamka/example/6ex.webp" 
-                            data-plans="no,yes,yes">
-                            <td>Виджет связи <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">500₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Безопасный вход (SSL)" 
-                            data-desc="Это цифровой замок. Он вешает значок замочка в браузере. Без него браузеры будут пугать клиентов надписью «Сайт опасен», а с ним — полное доверие." 
-                            data-img="mamka/example/7ex.webp" 
-                            data-plans="yes,yes,yes">
-                            <td>SSL сертификат <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">500₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Юридическая защита" 
-                            data-desc="Официальная бумага для проверок. По закону РФ (152-ФЗ), если вы берете даже имя клиента, нужна эта политика, иначе можно влететь на крупный штраф." 
-                            data-img="mamka/example/8ex.webp" 
-                            data-plans="no,no,yes">
-                            <td>Политика конфиденциальности <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">500₽</td>
-                        </tr>
-
-                        <tr class="sas-info-row" 
-                            data-title="Указатель на карте" 
-                            data-desc="Встроим интерактивную карту прямо в сайт. Клиенту не придется копировать адрес — он сразу увидит, как к вам доехать или дойти." 
-                            data-img="mamka/example/9ex.webp" 
-                            data-plans="no,no,yes">
-                            <td>Интеграция Яндекс Карт <span class="sas-question-mark">?</span></td>
-                            <td style="text-align: center;">300₽</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <div id="sasServiceModal" class="sas-modal-overlay">
-                <div class="sas-modal-content">
-                    <span class="sas-close">&times;</span>
-                    <h2 id="sasModalTitle">Услуга угуга</h2>
-                    <img id="sasModalImg" src="mamka/example/worma.webp" alt="Пример съел червячок worma" style="width:100%; border-radius:10px; margin: 15px 0;">
-                    <p id="sasModalDesc">Какое-то описание для чего-то</p>
-                </div>
-            </div>
-        </div>
+        </footer>
     </div>
 
-    <br>
-    <br>
-    <br>
-    <br>
-    <h2 align="center" class="padaMar">Disite - быстрая разработка сайтов для старта бизнеса</h2>
-    <p align="center" class="padaMar">Проект команды UDay. Создаем простые, быстрые и недорогие сайты, которые сразу готовы приводить вам клиентов. Никакой переплаты за лишние функции.</p>
 
-    <div style="margin: 70px 25px 0 25px;">
 
-        <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
 
-            <div class="rdr" style="background-color: #00a4b2; border: none;">
-                <img src="mamka/rocket.webp" alt="Опыт работы" style="background-color: white;">
-                <h2 style="color: white;">4 года</h2>
-                <p style="color: white;">Профессионально создаем IT-продукты с 2022 года. Пишем чистый код, запускаем стабильные проекты и отвечаем за финальный результат.</p>
-            </div>
 
-            <div class="rdr">
-                <img src="mamka/card.webp" alt="Разработка">
-                <h2>Ручная работа</h2>
-                <p>Никаких скучных шаблонов и конструкторов. Пишем код вручную под вашу задачу - сайт будет летать на любых устройствах и сразу понравится вашим клиентам.</p>
-            </div>
 
-            <div class="rdr">
-                <img src="mamka/love.webp" alt="Надежность">
-                <h2>С заботой</h2>
-                <p>Мы искренне любим то, что делаем. В каждый проект мы вкладываем максимум усилий, уделяя внимание каждой строчке кода и каждому пикселю.</p>
-            </div>
 
 
-        </div>
 
-    </div>
-    <br>
-    <br>
 
-    <h2 align="center">Частые вопросы</h2>
-    <p align="center">Узнайте вопрос не дожидаясь ответа оператора</p>
 
 
-    <div class="magaga">
 
-        <div class="cardWhat">
-            <h3>Что нужно будет оплачивать в будущем?</h3>
-            <p>Сайт не может существовать сам по себе. Даже если при запуске вы получили домен или хостинг в подарок, через время их нужно будет продлевать:</p>
-            <ul>
-                <li>Домен (имя сайта): Аренда адреса в сети (например, vash-biznes.ru). Стоит от 200 рублей в год.</li>
-                <li>Хостинг (сервер): Место, где хранятся файлы и код сайта, чтобы он работал 24/7. Стоит примерно 300 рублей в месяц.</li>
-            </ul>
-        </div>
-        
-        <div class="cardWhat">
-            <h3>Могу ли я самостоятельно менять что-то на сайте?</h3>
-            <p>Да. Если вы знаете базовый HTML, то сможете без проблем править код — мы отдаем проект с чистой и понятной структурой. Если навыков или времени нет, просто доверьте это нам: мы оперативно внесем любые правки под ваши задачи.</p>
-        </div>
-        <div class="cardWhat">
-            <h3>Будет ли сайт адаптирован под мобильные телефоны?</h3>
-            <p>Конечно. Мы ювелирно настраиваем верстку под любые устройства: смартфоны, планшеты, ноутбуки и огромные мониторы. Сайт будет открываться мгновенно, а интерфейс останется удобным на любом экране.</p>
-        </div>
-    </div>
 
-    <br>
-    <br>
-
-    <footer>
-
-        <div class="footer">
-            <div style="flex-wrap: wrap; display: flex; gap: 30px;">
-                <div style="justify-content: center;">
-                    <h2>Решения</h2>
-                    <a href="UCloudHost.html">Хостинговое ПО</a>
-                    <a href="UCloudHost.html">UCloud</a>
-                    <a id="NF">Бесплатные API</a>
-                    <a href="https://dmitryuday.github.io/ABartaj/index.html">ABartaj</a>
-                    <a id="NF">Защита от DoS</a>
-                    <a id="NF">Антивирус Machine Sheeld</a>
-                </div>
-
-                <div style="justify-content: center;">
-                    <h2>Создание сайтов</h2>
-                    <a href="vizitka.html">Сайт-визитка</a>
-                    <a href="landingPage.html">Лендинг Пейдж</a>
-                    <a href="corporate.html">Корпоративный сайт</a>
-                    <a id="NF">Интернет магазин</a>
-                    <a id="NF">Сайт под ключ</a>
-                </div>
-
-                <div style="justify-content: center;">
-                    <h2>SEO</h2>
-                    <a id="NF">Продвижение</a>
-                    <a id="NF">Оптимизация</a>
-                    <a id="NF">Оптимизация под нейросети</a>
-                    <a href=""></a>
-                    <a href=""></a>
-                </div>
-
-                <div style="justify-content: center;">
-                    <h2>Полезное</h2>
-
-                    <a onclick="openRekvizityModal(); return false;" style="cursor: pointer;">Реквизиты</a>
-                    <a href="https://dmitryuday.github.io/UDay/pdf/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D0%B0%D1%8F%20%D0%BE%D1%84%D0%B5%D1%80%D1%82%D0%B0%20Disite.pdf">Публичная оферта</a>
-                    <a href="https://dmitryuday.github.io/UDay/reestr.html">Документы(реестр UDay)</a>
-                    <a href="https://dmitryuday.github.io/UDay/pdf/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0Disite.pdf">Политика конфиденциальности</a>
-                    <a href="tg://resolve?domain=RUdolphuFeedBack_bot">Сообщить о проблеме</a>
-                    <a href="https://dmitryuday.github.io/UDay/">Сайт UDay</a>
-                </div>
-
-                <div style="justify-content: center;">
-                    <h2>Студия</h2>
-                    <a href="about.html">О нас</a>
-                    <a id="NF">Портфолио</a>
-                    <a onclick="openContactSphere(); return false;">Контакты</a>
-                    <a href="blog.html">Блог</a>
-                    <a id="NF">Отзывы клиентов</a>
-                </div>
-            </div>
-
-
-
-
-
-
-            <div class="sas">
-
-                <div class="bp">
-                    <a href="tg://resolve?domain=Manager_Disite" style="text-decoration: underline;">Менеджер</a>
-                    <i style="color: white;">Отвечает быстро</i>
-                </div>
-                <br>
-                <div class="bp">
-                    <a href="tg://resolve?domain=RUdolphuFeedBack_bot" style="text-decoration: underline;">Бот отзывов</a>
-                    <i style="color: white;">Оставьте свой отзыв о сервисе</i>
-                </div>
-                <br>
-                <div>
-                    <div style="display: flex; gap:10px;" class="btn">
-                        <a href="https://vk.ru/club239700307" class="blue"><img src="mamka\social\vkIcon.webp" alt="иконка вк" width="50px"></a>
-                        <a href="https://t.me/zakazati_sait" class="blueW"><img src="mamka\social\tgIcon.webp" alt="иконка телеграм" width="50px"></a>
-                        <a href="https://dzen.ru/disite_studio?share_to=link" class="black"><img src="mamka\social\whatsAppIcon.webp" alt="иконка вацап" width="50px"></a>
-                    </div>
-                    <div style="display: flex; gap:10px;" class="btn">
-                        <a href="https://github.com/DmitryUDay" class="black"><img src="mamka\social\githubIcon.webp" alt="иконка гитхаб" width="50px"></a>
-                        <a href="404.html" class="red"><img src="mamka\social\youtubeIcon.webp" alt="иконка ютюб" width="50px"></a>
-                        <a href="404.html" class="black"><img src="mamka\social\tiktokIcon.webp" alt="иконка тикток" width="50px"></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <br>
-        <hr>
-        <br>
-        <div style="display: flex; justify-content: space-between;">
-            <p style="color: #CBD5E0;">© 2026 Disite Studio. Все права защищены.</p>
-            <a href="https://dmitryuday.github.io/UDay/" style="color: #CBD5E0; text-decoration: underline;">Проект UDay Develoop</a>
-        </div>
-
-    </footer>
-
-    <button id="scrollToTop" title="Наверх"><i class="fas fa-chevron-up" id="circi"></i><p>Наверх</p></button>
-
-    <button id="chatButton" onclick="openContactSphere(); return false;" target="_blank" title="Открыть чат"><i class="fas fa-comments" style="color: white;"></i></button>
-
-
-
-
-
-    <div id="nfModal" class="modal-overlay">
-        <div class="modal-content">
-            <div class="modal-icon"><img src="https://dmitryuday.github.io/UDay/img/anima.gif" alt="анимация ошибки" width="70%"></div>
-            <h2 class="modal-title">Опаньки</h2>
-            <p class="modal-message" >
-                К сожалению, эта страница временно недоступна.
-                Мы уже исправляем проблему.<br>
-                Если вопрос срочный, свяжитесь с <br> <a onclick="lambdaOpen()" style="color: #3498db;">службой поддержки</a>.
-
-            </p>
-            <button class="modal-button" onclick="closeModal()">Понятно</button>
-        </div>
-    </div>
-
-<div id="contactSphere" class="glassContainer">
-  <div class="crystalOverlay"></div>
-  <div class="aquaDialog">
-    <button class="crystalClose" id="clClosee">×</button>
-    <h2 class="oceanTitle">Выберите вариант связи</h2>
-    <div class="waveOptions">
-      <a href="tg://resolve?domain=Manager_Disite" target="_blank" class="rippleOption">
-        <i class="fab fa-telegram"></i>
-        <span class="flowText">Telegram</span>
-      </a>
-      <a href="https://vk.ru/club239700307" target="_blank" class="rippleOption">
-        <i class="fab fa-vk"></i>
-        <span class="flowText">VK</span>
-      </a>
-      <a href="https://wa.me/79881892838" target="_blank" class="rippleOption">
-        <i class="fab fa-whatsapp"></i>
-        <span class="flowText">WhatsApp</span>
-      </a>
-      <div class="rippleOption rippleDisabled">
-        <i class="fas fa-robot"></i>
-        <span class="flowText">TG Бот</span>
-        <span class="soonBadge">скоро</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-
-<div id="wizardModal" class="wizard-overlay">
-    <div class="wizard-card">
-        <button class="wizard-close" onclick="closeWizard()">&times;</button>
-        
-        <div class="wizard-header">
-            <h2 class="wizard-title">Мастер настроек</h2>
-            <p class="wizard-subtitle">Чем могу помочь?</p>
-        </div>
-
-        <div class="wizard-options">
-            <a href="helpSite.html" class="wizard-item">
-                <div class="wizard-icon-box">
-                    <i class="fas fa-laptop-code"></i>
-                </div>
-                <div class="wizard-text">
-                    <span class="wizard-label">Настройка сайта</span>
-                    <span class="wizard-desc">Домен, хостинг, обновление</span>
-                </div>
-                <i class="fas fa-chevron-right wizard-arrow"></i>
-            </a>
-
-            <a href="setup-domain.html" class="wizard-item">
-                <div class="wizard-icon-box">
-                    <i class="fas fa-globe"></i>
-                </div>
-                <div class="wizard-text">
-                    <span class="wizard-label">Индексирование</span>
-                    <span class="wizard-desc">Статистика посещаемости и видимость в поиске</span>
-                </div>
-                <i class="fas fa-chevron-right wizard-arrow"></i>
-            </a>
-
-            <a href="setup-ucloud.html" class="wizard-item">
-                <div class="wizard-icon-box ucloud-accent">
-                    <i class="fas fa-server"></i>
-                </div>
-                <div class="wizard-text">
-                    <span class="wizard-label">Сервер UCloud</span>
-                    <span class="wizard-desc">Настроить UCloud или получить UOS</span>
-                </div>
-                <i class="fas fa-chevron-right wizard-arrow"></i>
-            </a>
-        </div>
-    </div>
-</div>
-
-<!-- ОСНОВНАЯ МОДАЛКА ЗАКАЗА -->
-<div id="sasLeadModalOverlay" class="sas-lead-overlay">
-  <div class="sas-lead-content">
-    <button onclick="closeLeadModal()" class="sas-lead-close">&times;</button>
-
-    <h2 style="margin: 0 0 15px 0; color: #222;">Заказать сайт</h2>
-    
-    <form id="sasLeadForm" autocomplete="off">
-        <div class="sas-lead-group">
-            <input type="text" id="sasName" name="name" placeholder=" " required>
-            <label for="sasName">Ваше имя</label>
-        </div>
-
-        <div class="sas-lead-group">
-            <input type="text" id="sasContact" name="contact" placeholder=" " required>
-            <label for="sasContact">Телефон / Telegram / Email</label>
-        </div>
-
-        <div class="sas-lead-group">
-            <textarea id="sasMessage" name="message" rows="3" placeholder=" "></textarea>
-            <label for="sasMessage">Пожелания к проекту</label>
-        </div>
-
-        <button type="submit" id="sasLeadSubmitBtn" class="sas-lead-submit">
-            <span class="btn-text">Отправить заявку</span>
-            <span class="btn-spinner"></span>
-        </button>
-        <p class="policySendii">
-            Нажимая кнопку «Отправить заявку», вы даёте согласие на обработку своих персональных данных в соответствии с 
-            <a href="https://dmitryuday.github.io/UDay/pdf/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0Disite.pdf" target="_blank">Политикой конфиденциальности</a>
-        </p>
-    </form>
-
-    <div class="buttonSocial">
-      <div class="btnSocSend">
-        <a href="https://t.me/Manager_Disite"><img src="mamka/social/tgIcon.webp" alt="TG" class="whiteIcons"></a>
-      </div>
-      <div class="btnSocSend">
-        <a href="https://max.ru/join/bd5VgkCYsEJRKg8mtF-tIuv-vICw0paNbUig97ygRlk"><img src="mamka/social/maxim.webp" alt="Max" class="whiteIcons"></a>
-      </div>
-      <div class="btnSocSend">
-        <a href="https://vk.ru/disite_studio"><img src="mamka/social/vkIcon.webp" alt="VK" class="whiteIcons"></a>
-      </div>
-      <div class="btnSocSend">
-        <a href="https://wa.me/79881892838"><img src="mamka/social/wakawaka.webp" alt="WA" class="whiteIcons"></a>
-      </div>
-      <div class="btnSocSend">
-        <a href="mailto:disitedigitalstudio@gmail.com"><img src="mamka/social/email.webp" alt="Email" class="whiteIcons"></a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- МОДАЛКА СТАТУСА (УСПЕХ / ОШИБКА / СЕТЬ) -->
-<div id="sasStatusModalOverlay" class="sas-lead-overlay">
-  <div class="sas-lead-content sas-status-content">
-    <button onclick="closeStatusModal()" class="sas-lead-close">&times;</button>
-
-    <!-- Иконка Успеха -->
-    <div id="statusIconSuccess" class="status-icon icon-success" style="display: none;">
-      <svg viewBox="0 0 52 52">
-        <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
-        <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
-      </svg>
-    </div>
-
-    <!-- Иконка Ошибки (Красный крест) -->
-    <div id="statusIconError" class="status-icon icon-error" style="display: none;">
-      <svg viewBox="0 0 52 52">
-        <circle class="cross-circle" cx="26" cy="26" r="25" fill="none"/>
-        <path class="cross-path" fill="none" d="M16 16 L36 36 M36 16 L16 36"/>
-      </svg>
-    </div>
-
-    <!-- Иконка Ошибки Сети (Оранжевый треугольник) -->
-    <div id="statusIconNetwork" class="status-icon icon-network" style="display: none;">
-      <svg viewBox="0 0 52 52">
-        <path class="triangle-path" fill="none" d="M26 6 L48 44 L4 44 Z"/>
-        <line x1="26" y1="18" x2="26" y2="30" class="triangle-mark"/>
-        <circle cx="26" cy="37" r="2" class="triangle-dot"/>
-      </svg>
-    </div>
-
-    <h3 id="statusTitle" class="status-title"></h3>
-    <p id="statusDesc" class="status-desc"></p>
-  </div>
-</div>
-
-
-
-<!-- Модальное окно с реквизитами -->
-<div id="rekvizityModal" class="sas-modal-overlay">
-    <div class="sas-modal-content">
-        <span class="sas-close" id="rekvizityClose">&times;</span>
-        <h2 id="rekvizityTitle" style="color: #222; margin-bottom: 20px;">Реквизиты студии</h2>
-
-        <div class="contanter">
-            <div class="lineDesizgnRequiz">
-                <p style="margin: 5px 0; color: #333;"><strong>Самозанятый</strong> Южаков Дмитрий Евгеньевич</p>
-                <div class="brbrPatapimRequizits"></div>
-                <p style="margin: 5px 0; color: #555;">ИНН: 231846763233</p>
-                <div class="brbrPatapimRequizits"></div>
-                <p style="margin: 5px 0; color: #333;"><strong>Регион деятельности:</strong></p>
-                <p style="margin: 5px 0; color: #555;">Краснодарский край г.Сочи</p>
-                <div class="brbrPatapimRequizits"></div>
-                <p style="margin: 5px 0; color: #333;"><strong>Контакты для связи:</strong></p>
-                <p style="margin: 5px 0; color: #555;">📞 <a href="tel:+7 (988) 189-28-38">+7 (988) 189-28-38</a></p>
-                <p style="margin: 5px 0; color: #555;">📧 <a href="mailto:Dimas05.08.09@yandex.ru">Dimas05.08.09@yandex.ru</a></p>
-            </div>
-            <br>
-            <div class="lineDesizgnRequiz">
-                <p style="margin: 5px 0; color: #333;"><strong>Самозанятый</strong> Осипов Дмитрий Сергеевич</p>
-                <div class="brbrPatapimRequizits"></div>
-                <p style="margin: 5px 0; color: #555;">ИНН: 236401250204</p>
-                <div class="brbrPatapimRequizits"></div>
-                <p style="margin: 5px 0; color: #333;"><strong>Регион деятельности:</strong></p>
-                <p style="margin: 5px 0; color: #555;">Краснодарский край г.Кропоткин</p>
-                <div class="brbrPatapimRequizits"></div>
-                <p style="margin: 5px 0; color: #333;"><strong>Контакты для связи:</strong></p>
-                <p style="margin: 5px 0; color: #555;">📞 <a href="tel:+7 (961) 525-95-12">+7 (961) 525-95-12</a></p>
-                <p style="margin: 5px 0; color: #555;">📧 <a href="mailto:d1mastw@yandex.ru">d1mastw@yandex.ru</a></p>
-            </div>
-        </div>
-
-        <button onclick="closeRekvizityModal()" class="allrightRequeiz">Понятно</button>
-    </div>
-</div>
-
-
-
-
-
-<div id="privacy-banner" style="display: none; position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); width: 90%; max-width: 500px; background: #fff; border: 1px solid #00a4b2; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); padding: 20px; z-index: 10000; font-family: sans-serif;">
-    <div style="margin-bottom: 15px; color: #333; font-size: 14px; line-height: 1.4;">
-        Уважаем вашу приватность! Ваше пребывание на сайте означает согласие с <strong>нашими правилами</strong>
-    </div>
-    <div style="display: flex; gap: 10px; justify-content: flex-end;">
-        <a href="https://dmitryuday.github.io/UDay/pdf/policyDisite.pdf" style="text-decoration: none; color: #00a4b2; font-size: 14px; padding: 10px 15px; border: 1px solid #00a4b2; border-radius: 8px; transition: 0.3s;">Что внутри?</a>
-        <button onclick="acceptPrivacy()" style="background: #00a4b2; color: #fff; border: none; padding: 10px 20px; border-radius: 8px; font-size: 14px; cursor: pointer; transition: 0.3s;">Принять</button>
-    </div>
-</div>
-
-
-
-
-
-<script src="js/adaptiveBurger.js"></script> <!-- бургер Меню для телефонов -->
-<script src="js/errorModal.js"></script><!-- Ошибочная ссылка -->
-<script src="js/upBTN.js"></script><!-- Кнопка вверх -->
-<script src="js/modal.js"></script><!-- Кнопка помощи с контактами -->
-<script src="js/cardVzuh.js"></script><!-- какаята хуйня -->
-<script src="js/acceptCookie.js"></script><!-- Окно принятия куки -->
-<script src="js/modalTareffe.js"></script><!-- модалка с подробностями о доп услугах -->
-<script src="js/aboutAnimation.js"></script><!-- Анимации всей страницы -->
-<script src="js/modalWizard.js"></script><!-- Модалка мастера настроек -->
-<script src="js/pechatMachine.js"></script><!-- Анимация печати текста -->
-<script src="js/karousel.js"></script><!-- Каруселька -->
-<script src="js/submitApl.js"></script><!-- Оставить заявку окно -->
-<script src="js/requizits.js"></script><!-- Модалка реквизитов -->
-
-
-
-
-
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110093519', 'ym');
-
-    ym(110093519, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/110093519" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 </body>
 </html>
 
 
-<script>
-    const preloader = document.getElementById('preloader');
-
-    function hidePreloader() {
-    if (!preloader.classList.contains('loader-hidden')) {
-        preloader.classList.add('loader-hidden');
-    }
-    }
-
-    window.addEventListener('load', hidePreloader);
-
-    setTimeout(hidePreloader, 2000);
-</script>
+<script type="application/json" id="data-json" src="product.json"></script>
+<script src="js/navigation.js"></script> <!-- Навигационное меню генерится -->
+<script src="js/snow.js"></script> <!-- перхоть на сайте -->
+<script src="js/calculator.js"></script> <!-- калькулятор -->
+<script src="js/videVersee.js"></script> <!-- пример процесса интерактивный -->
+<script src="js/typeMachine.js"></script> <!-- печаталка -->
+<script src="js/floatCard.js"></script> <!-- Парящие карты в начале -->
